@@ -1,0 +1,2521 @@
+date,trends_score,park
+2004-01-01,21,Yellowstone National Park
+2004-02-01,21,Yellowstone National Park
+2004-03-01,26,Yellowstone National Park
+2004-04-01,29,Yellowstone National Park
+2004-05-01,34,Yellowstone National Park
+2004-06-01,31,Yellowstone National Park
+2004-07-01,30,Yellowstone National Park
+2004-08-01,23,Yellowstone National Park
+2004-09-01,19,Yellowstone National Park
+2004-10-01,18,Yellowstone National Park
+2004-11-01,15,Yellowstone National Park
+2004-12-01,17,Yellowstone National Park
+2005-01-01,21,Yellowstone National Park
+2005-02-01,21,Yellowstone National Park
+2005-03-01,24,Yellowstone National Park
+2005-04-01,30,Yellowstone National Park
+2005-05-01,35,Yellowstone National Park
+2005-06-01,35,Yellowstone National Park
+2005-07-01,28,Yellowstone National Park
+2005-08-01,24,Yellowstone National Park
+2005-09-01,15,Yellowstone National Park
+2005-10-01,15,Yellowstone National Park
+2005-11-01,15,Yellowstone National Park
+2005-12-01,12,Yellowstone National Park
+2006-01-01,18,Yellowstone National Park
+2006-02-01,19,Yellowstone National Park
+2006-03-01,20,Yellowstone National Park
+2006-04-01,25,Yellowstone National Park
+2006-05-01,27,Yellowstone National Park
+2006-06-01,30,Yellowstone National Park
+2006-07-01,26,Yellowstone National Park
+2006-08-01,21,Yellowstone National Park
+2006-09-01,18,Yellowstone National Park
+2006-10-01,15,Yellowstone National Park
+2006-11-01,13,Yellowstone National Park
+2006-12-01,13,Yellowstone National Park
+2007-01-01,21,Yellowstone National Park
+2007-02-01,18,Yellowstone National Park
+2007-03-01,22,Yellowstone National Park
+2007-04-01,24,Yellowstone National Park
+2007-05-01,28,Yellowstone National Park
+2007-06-01,30,Yellowstone National Park
+2007-07-01,30,Yellowstone National Park
+2007-08-01,24,Yellowstone National Park
+2007-09-01,18,Yellowstone National Park
+2007-10-01,15,Yellowstone National Park
+2007-11-01,14,Yellowstone National Park
+2007-12-01,14,Yellowstone National Park
+2008-01-01,20,Yellowstone National Park
+2008-02-01,19,Yellowstone National Park
+2008-03-01,20,Yellowstone National Park
+2008-04-01,22,Yellowstone National Park
+2008-05-01,24,Yellowstone National Park
+2008-06-01,23,Yellowstone National Park
+2008-07-01,23,Yellowstone National Park
+2008-08-01,19,Yellowstone National Park
+2008-09-01,18,Yellowstone National Park
+2008-10-01,13,Yellowstone National Park
+2008-11-01,12,Yellowstone National Park
+2008-12-01,13,Yellowstone National Park
+2009-01-01,22,Yellowstone National Park
+2009-02-01,18,Yellowstone National Park
+2009-03-01,23,Yellowstone National Park
+2009-04-01,23,Yellowstone National Park
+2009-05-01,31,Yellowstone National Park
+2009-06-01,33,Yellowstone National Park
+2009-07-01,33,Yellowstone National Park
+2009-08-01,28,Yellowstone National Park
+2009-09-01,25,Yellowstone National Park
+2009-10-01,20,Yellowstone National Park
+2009-11-01,15,Yellowstone National Park
+2009-12-01,16,Yellowstone National Park
+2010-01-01,22,Yellowstone National Park
+2010-02-01,20,Yellowstone National Park
+2010-03-01,23,Yellowstone National Park
+2010-04-01,23,Yellowstone National Park
+2010-05-01,33,Yellowstone National Park
+2010-06-01,37,Yellowstone National Park
+2010-07-01,36,Yellowstone National Park
+2010-08-01,26,Yellowstone National Park
+2010-09-01,18,Yellowstone National Park
+2010-10-01,16,Yellowstone National Park
+2010-11-01,13,Yellowstone National Park
+2010-12-01,14,Yellowstone National Park
+2011-01-01,24,Yellowstone National Park
+2011-02-01,18,Yellowstone National Park
+2011-03-01,19,Yellowstone National Park
+2011-04-01,23,Yellowstone National Park
+2011-05-01,29,Yellowstone National Park
+2011-06-01,29,Yellowstone National Park
+2011-07-01,36,Yellowstone National Park
+2011-08-01,25,Yellowstone National Park
+2011-09-01,19,Yellowstone National Park
+2011-10-01,13,Yellowstone National Park
+2011-11-01,12,Yellowstone National Park
+2011-12-01,14,Yellowstone National Park
+2012-01-01,21,Yellowstone National Park
+2012-02-01,20,Yellowstone National Park
+2012-03-01,20,Yellowstone National Park
+2012-04-01,23,Yellowstone National Park
+2012-05-01,29,Yellowstone National Park
+2012-06-01,34,Yellowstone National Park
+2012-07-01,31,Yellowstone National Park
+2012-08-01,26,Yellowstone National Park
+2012-09-01,21,Yellowstone National Park
+2012-10-01,13,Yellowstone National Park
+2012-11-01,11,Yellowstone National Park
+2012-12-01,16,Yellowstone National Park
+2013-01-01,19,Yellowstone National Park
+2013-02-01,18,Yellowstone National Park
+2013-03-01,20,Yellowstone National Park
+2013-04-01,22,Yellowstone National Park
+2013-05-01,28,Yellowstone National Park
+2013-06-01,31,Yellowstone National Park
+2013-07-01,30,Yellowstone National Park
+2013-08-01,26,Yellowstone National Park
+2013-09-01,19,Yellowstone National Park
+2013-10-01,16,Yellowstone National Park
+2013-11-01,14,Yellowstone National Park
+2013-12-01,13,Yellowstone National Park
+2014-01-01,19,Yellowstone National Park
+2014-02-01,19,Yellowstone National Park
+2014-03-01,19,Yellowstone National Park
+2014-04-01,34,Yellowstone National Park
+2014-05-01,24,Yellowstone National Park
+2014-06-01,25,Yellowstone National Park
+2014-07-01,33,Yellowstone National Park
+2014-08-01,28,Yellowstone National Park
+2014-09-01,18,Yellowstone National Park
+2014-10-01,13,Yellowstone National Park
+2014-11-01,12,Yellowstone National Park
+2014-12-01,12,Yellowstone National Park
+2015-01-01,19,Yellowstone National Park
+2015-02-01,18,Yellowstone National Park
+2015-03-01,22,Yellowstone National Park
+2015-04-01,24,Yellowstone National Park
+2015-05-01,27,Yellowstone National Park
+2015-06-01,25,Yellowstone National Park
+2015-07-01,24,Yellowstone National Park
+2015-08-01,23,Yellowstone National Park
+2015-09-01,17,Yellowstone National Park
+2015-10-01,14,Yellowstone National Park
+2015-11-01,11,Yellowstone National Park
+2015-12-01,11,Yellowstone National Park
+2016-01-01,15,Yellowstone National Park
+2016-02-01,16,Yellowstone National Park
+2016-03-01,15,Yellowstone National Park
+2016-04-01,18,Yellowstone National Park
+2016-05-01,24,Yellowstone National Park
+2016-06-01,24,Yellowstone National Park
+2016-07-01,21,Yellowstone National Park
+2016-08-01,19,Yellowstone National Park
+2016-09-01,15,Yellowstone National Park
+2016-10-01,12,Yellowstone National Park
+2016-11-01,11,Yellowstone National Park
+2016-12-01,9,Yellowstone National Park
+2017-01-01,15,Yellowstone National Park
+2017-02-01,14,Yellowstone National Park
+2017-03-01,14,Yellowstone National Park
+2017-04-01,17,Yellowstone National Park
+2017-05-01,23,Yellowstone National Park
+2017-06-01,27,Yellowstone National Park
+2017-07-01,29,Yellowstone National Park
+2017-08-01,20,Yellowstone National Park
+2017-09-01,18,Yellowstone National Park
+2017-10-01,17,Yellowstone National Park
+2017-11-01,13,Yellowstone National Park
+2017-12-01,11,Yellowstone National Park
+2018-01-01,15,Yellowstone National Park
+2018-02-01,16,Yellowstone National Park
+2018-03-01,18,Yellowstone National Park
+2018-04-01,18,Yellowstone National Park
+2018-05-01,22,Yellowstone National Park
+2018-06-01,25,Yellowstone National Park
+2018-07-01,36,Yellowstone National Park
+2018-08-01,26,Yellowstone National Park
+2018-09-01,15,Yellowstone National Park
+2018-10-01,12,Yellowstone National Park
+2018-11-01,10,Yellowstone National Park
+2018-12-01,11,Yellowstone National Park
+2019-01-01,14,Yellowstone National Park
+2019-02-01,13,Yellowstone National Park
+2019-03-01,15,Yellowstone National Park
+2019-04-01,16,Yellowstone National Park
+2019-05-01,23,Yellowstone National Park
+2019-06-01,31,Yellowstone National Park
+2019-07-01,32,Yellowstone National Park
+2019-08-01,24,Yellowstone National Park
+2019-09-01,19,Yellowstone National Park
+2019-10-01,13,Yellowstone National Park
+2019-11-01,11,Yellowstone National Park
+2019-12-01,11,Yellowstone National Park
+2020-01-01,15,Yellowstone National Park
+2020-02-01,15,Yellowstone National Park
+2020-03-01,14,Yellowstone National Park
+2020-04-01,13,Yellowstone National Park
+2020-05-01,22,Yellowstone National Park
+2020-06-01,35,Yellowstone National Park
+2020-07-01,38,Yellowstone National Park
+2020-08-01,33,Yellowstone National Park
+2020-09-01,29,Yellowstone National Park
+2020-10-01,22,Yellowstone National Park
+2020-11-01,13,Yellowstone National Park
+2020-12-01,13,Yellowstone National Park
+2021-01-01,18,Yellowstone National Park
+2021-02-01,17,Yellowstone National Park
+2021-03-01,22,Yellowstone National Park
+2021-04-01,26,Yellowstone National Park
+2021-05-01,37,Yellowstone National Park
+2021-06-01,42,Yellowstone National Park
+2021-07-01,37,Yellowstone National Park
+2021-08-01,28,Yellowstone National Park
+2021-09-01,28,Yellowstone National Park
+2021-10-01,18,Yellowstone National Park
+2021-11-01,16,Yellowstone National Park
+2021-12-01,16,Yellowstone National Park
+2022-01-01,23,Yellowstone National Park
+2022-02-01,24,Yellowstone National Park
+2022-03-01,23,Yellowstone National Park
+2022-04-01,26,Yellowstone National Park
+2022-05-01,31,Yellowstone National Park
+2022-06-01,100,Yellowstone National Park
+2022-07-01,30,Yellowstone National Park
+2022-08-01,26,Yellowstone National Park
+2022-09-01,21,Yellowstone National Park
+2022-10-01,15,Yellowstone National Park
+2022-11-01,16,Yellowstone National Park
+2022-12-01,18,Yellowstone National Park
+2023-01-01,23,Yellowstone National Park
+2023-02-01,20,Yellowstone National Park
+2023-03-01,19,Yellowstone National Park
+2023-04-01,21,Yellowstone National Park
+2023-05-01,30,Yellowstone National Park
+2023-06-01,34,Yellowstone National Park
+2023-07-01,33,Yellowstone National Park
+2023-08-01,25,Yellowstone National Park
+2023-09-01,21,Yellowstone National Park
+2023-10-01,16,Yellowstone National Park
+2023-11-01,14,Yellowstone National Park
+2023-12-01,14,Yellowstone National Park
+2024-01-01,18,Yellowstone National Park
+2024-02-01,18,Yellowstone National Park
+2024-03-01,18,Yellowstone National Park
+2024-04-01,21,Yellowstone National Park
+2024-05-01,29,Yellowstone National Park
+2024-06-01,31,Yellowstone National Park
+2024-07-01,36,Yellowstone National Park
+2024-08-01,23,Yellowstone National Park
+2024-09-01,20,Yellowstone National Park
+2024-10-01,15,Yellowstone National Park
+2024-11-01,13,Yellowstone National Park
+2024-12-01,14,Yellowstone National Park
+2004-01-01,86,Grand Canyon National Park
+2004-02-01,82,Grand Canyon National Park
+2004-03-01,86,Grand Canyon National Park
+2004-04-01,94,Grand Canyon National Park
+2004-05-01,100,Grand Canyon National Park
+2004-06-01,81,Grand Canyon National Park
+2004-07-01,83,Grand Canyon National Park
+2004-08-01,67,Grand Canyon National Park
+2004-09-01,69,Grand Canyon National Park
+2004-10-01,62,Grand Canyon National Park
+2004-11-01,62,Grand Canyon National Park
+2004-12-01,61,Grand Canyon National Park
+2005-01-01,76,Grand Canyon National Park
+2005-02-01,77,Grand Canyon National Park
+2005-03-01,100,Grand Canyon National Park
+2005-04-01,77,Grand Canyon National Park
+2005-05-01,92,Grand Canyon National Park
+2005-06-01,86,Grand Canyon National Park
+2005-07-01,69,Grand Canyon National Park
+2005-08-01,68,Grand Canyon National Park
+2005-09-01,51,Grand Canyon National Park
+2005-10-01,55,Grand Canyon National Park
+2005-11-01,55,Grand Canyon National Park
+2005-12-01,43,Grand Canyon National Park
+2006-01-01,70,Grand Canyon National Park
+2006-02-01,66,Grand Canyon National Park
+2006-03-01,73,Grand Canyon National Park
+2006-04-01,77,Grand Canyon National Park
+2006-05-01,76,Grand Canyon National Park
+2006-06-01,69,Grand Canyon National Park
+2006-07-01,69,Grand Canyon National Park
+2006-08-01,54,Grand Canyon National Park
+2006-09-01,53,Grand Canyon National Park
+2006-10-01,56,Grand Canyon National Park
+2006-11-01,48,Grand Canyon National Park
+2006-12-01,52,Grand Canyon National Park
+2007-01-01,62,Grand Canyon National Park
+2007-02-01,59,Grand Canyon National Park
+2007-03-01,80,Grand Canyon National Park
+2007-04-01,73,Grand Canyon National Park
+2007-05-01,82,Grand Canyon National Park
+2007-06-01,74,Grand Canyon National Park
+2007-07-01,66,Grand Canyon National Park
+2007-08-01,54,Grand Canyon National Park
+2007-09-01,54,Grand Canyon National Park
+2007-10-01,54,Grand Canyon National Park
+2007-11-01,46,Grand Canyon National Park
+2007-12-01,44,Grand Canyon National Park
+2008-01-01,58,Grand Canyon National Park
+2008-02-01,65,Grand Canyon National Park
+2008-03-01,75,Grand Canyon National Park
+2008-04-01,68,Grand Canyon National Park
+2008-05-01,72,Grand Canyon National Park
+2008-06-01,50,Grand Canyon National Park
+2008-07-01,51,Grand Canyon National Park
+2008-08-01,48,Grand Canyon National Park
+2008-09-01,36,Grand Canyon National Park
+2008-10-01,34,Grand Canyon National Park
+2008-11-01,33,Grand Canyon National Park
+2008-12-01,32,Grand Canyon National Park
+2009-01-01,42,Grand Canyon National Park
+2009-02-01,48,Grand Canyon National Park
+2009-03-01,66,Grand Canyon National Park
+2009-04-01,61,Grand Canyon National Park
+2009-05-01,72,Grand Canyon National Park
+2009-06-01,70,Grand Canyon National Park
+2009-07-01,71,Grand Canyon National Park
+2009-08-01,62,Grand Canyon National Park
+2009-09-01,61,Grand Canyon National Park
+2009-10-01,60,Grand Canyon National Park
+2009-11-01,50,Grand Canyon National Park
+2009-12-01,45,Grand Canyon National Park
+2010-01-01,64,Grand Canyon National Park
+2010-02-01,57,Grand Canyon National Park
+2010-03-01,79,Grand Canyon National Park
+2010-04-01,74,Grand Canyon National Park
+2010-05-01,76,Grand Canyon National Park
+2010-06-01,56,Grand Canyon National Park
+2010-07-01,49,Grand Canyon National Park
+2010-08-01,43,Grand Canyon National Park
+2010-09-01,35,Grand Canyon National Park
+2010-10-01,30,Grand Canyon National Park
+2010-11-01,31,Grand Canyon National Park
+2010-12-01,30,Grand Canyon National Park
+2011-01-01,49,Grand Canyon National Park
+2011-02-01,43,Grand Canyon National Park
+2011-03-01,46,Grand Canyon National Park
+2011-04-01,49,Grand Canyon National Park
+2011-05-01,51,Grand Canyon National Park
+2011-06-01,52,Grand Canyon National Park
+2011-07-01,54,Grand Canyon National Park
+2011-08-01,38,Grand Canyon National Park
+2011-09-01,36,Grand Canyon National Park
+2011-10-01,30,Grand Canyon National Park
+2011-11-01,29,Grand Canyon National Park
+2011-12-01,28,Grand Canyon National Park
+2012-01-01,38,Grand Canyon National Park
+2012-02-01,40,Grand Canyon National Park
+2012-03-01,43,Grand Canyon National Park
+2012-04-01,43,Grand Canyon National Park
+2012-05-01,46,Grand Canyon National Park
+2012-06-01,48,Grand Canyon National Park
+2012-07-01,45,Grand Canyon National Park
+2012-08-01,38,Grand Canyon National Park
+2012-09-01,37,Grand Canyon National Park
+2012-10-01,29,Grand Canyon National Park
+2012-11-01,25,Grand Canyon National Park
+2012-12-01,28,Grand Canyon National Park
+2013-01-01,35,Grand Canyon National Park
+2013-02-01,34,Grand Canyon National Park
+2013-03-01,43,Grand Canyon National Park
+2013-04-01,42,Grand Canyon National Park
+2013-05-01,45,Grand Canyon National Park
+2013-06-01,46,Grand Canyon National Park
+2013-07-01,53,Grand Canyon National Park
+2013-08-01,45,Grand Canyon National Park
+2013-09-01,36,Grand Canyon National Park
+2013-10-01,48,Grand Canyon National Park
+2013-11-01,32,Grand Canyon National Park
+2013-12-01,48,Grand Canyon National Park
+2014-01-01,60,Grand Canyon National Park
+2014-02-01,41,Grand Canyon National Park
+2014-03-01,45,Grand Canyon National Park
+2014-04-01,46,Grand Canyon National Park
+2014-05-01,51,Grand Canyon National Park
+2014-06-01,48,Grand Canyon National Park
+2014-07-01,50,Grand Canyon National Park
+2014-08-01,41,Grand Canyon National Park
+2014-09-01,50,Grand Canyon National Park
+2014-10-01,45,Grand Canyon National Park
+2014-11-01,42,Grand Canyon National Park
+2014-12-01,48,Grand Canyon National Park
+2015-01-01,58,Grand Canyon National Park
+2015-02-01,63,Grand Canyon National Park
+2015-03-01,58,Grand Canyon National Park
+2015-04-01,47,Grand Canyon National Park
+2015-05-01,57,Grand Canyon National Park
+2015-06-01,51,Grand Canyon National Park
+2015-07-01,55,Grand Canyon National Park
+2015-08-01,48,Grand Canyon National Park
+2015-09-01,41,Grand Canyon National Park
+2015-10-01,38,Grand Canyon National Park
+2015-11-01,33,Grand Canyon National Park
+2015-12-01,36,Grand Canyon National Park
+2016-01-01,42,Grand Canyon National Park
+2016-02-01,44,Grand Canyon National Park
+2016-03-01,51,Grand Canyon National Park
+2016-04-01,45,Grand Canyon National Park
+2016-05-01,53,Grand Canyon National Park
+2016-06-01,49,Grand Canyon National Park
+2016-07-01,47,Grand Canyon National Park
+2016-08-01,41,Grand Canyon National Park
+2016-09-01,42,Grand Canyon National Park
+2016-10-01,41,Grand Canyon National Park
+2016-11-01,37,Grand Canyon National Park
+2016-12-01,39,Grand Canyon National Park
+2017-01-01,44,Grand Canyon National Park
+2017-02-01,45,Grand Canyon National Park
+2017-03-01,51,Grand Canyon National Park
+2017-04-01,49,Grand Canyon National Park
+2017-05-01,51,Grand Canyon National Park
+2017-06-01,50,Grand Canyon National Park
+2017-07-01,59,Grand Canyon National Park
+2017-08-01,48,Grand Canyon National Park
+2017-09-01,44,Grand Canyon National Park
+2017-10-01,43,Grand Canyon National Park
+2017-11-01,43,Grand Canyon National Park
+2017-12-01,48,Grand Canyon National Park
+2018-01-01,53,Grand Canyon National Park
+2018-02-01,50,Grand Canyon National Park
+2018-03-01,55,Grand Canyon National Park
+2018-04-01,50,Grand Canyon National Park
+2018-05-01,53,Grand Canyon National Park
+2018-06-01,56,Grand Canyon National Park
+2018-07-01,56,Grand Canyon National Park
+2018-08-01,49,Grand Canyon National Park
+2018-09-01,45,Grand Canyon National Park
+2018-10-01,38,Grand Canyon National Park
+2018-11-01,37,Grand Canyon National Park
+2018-12-01,39,Grand Canyon National Park
+2019-01-01,48,Grand Canyon National Park
+2019-02-01,52,Grand Canyon National Park
+2019-03-01,50,Grand Canyon National Park
+2019-04-01,55,Grand Canyon National Park
+2019-05-01,53,Grand Canyon National Park
+2019-06-01,55,Grand Canyon National Park
+2019-07-01,50,Grand Canyon National Park
+2019-08-01,43,Grand Canyon National Park
+2019-09-01,44,Grand Canyon National Park
+2019-10-01,39,Grand Canyon National Park
+2019-11-01,38,Grand Canyon National Park
+2019-12-01,37,Grand Canyon National Park
+2020-01-01,43,Grand Canyon National Park
+2020-02-01,44,Grand Canyon National Park
+2020-03-01,45,Grand Canyon National Park
+2020-04-01,30,Grand Canyon National Park
+2020-05-01,53,Grand Canyon National Park
+2020-06-01,58,Grand Canyon National Park
+2020-07-01,48,Grand Canyon National Park
+2020-08-01,43,Grand Canyon National Park
+2020-09-01,49,Grand Canyon National Park
+2020-10-01,42,Grand Canyon National Park
+2020-11-01,31,Grand Canyon National Park
+2020-12-01,31,Grand Canyon National Park
+2021-01-01,38,Grand Canyon National Park
+2021-02-01,43,Grand Canyon National Park
+2021-03-01,54,Grand Canyon National Park
+2021-04-01,55,Grand Canyon National Park
+2021-05-01,58,Grand Canyon National Park
+2021-06-01,58,Grand Canyon National Park
+2021-07-01,51,Grand Canyon National Park
+2021-08-01,39,Grand Canyon National Park
+2021-09-01,41,Grand Canyon National Park
+2021-10-01,39,Grand Canyon National Park
+2021-11-01,35,Grand Canyon National Park
+2021-12-01,35,Grand Canyon National Park
+2022-01-01,53,Grand Canyon National Park
+2022-02-01,59,Grand Canyon National Park
+2022-03-01,55,Grand Canyon National Park
+2022-04-01,55,Grand Canyon National Park
+2022-05-01,57,Grand Canyon National Park
+2022-06-01,52,Grand Canyon National Park
+2022-07-01,46,Grand Canyon National Park
+2022-08-01,46,Grand Canyon National Park
+2022-09-01,49,Grand Canyon National Park
+2022-10-01,45,Grand Canyon National Park
+2022-11-01,40,Grand Canyon National Park
+2022-12-01,40,Grand Canyon National Park
+2023-01-01,47,Grand Canyon National Park
+2023-02-01,49,Grand Canyon National Park
+2023-03-01,55,Grand Canyon National Park
+2023-04-01,49,Grand Canyon National Park
+2023-05-01,57,Grand Canyon National Park
+2023-06-01,56,Grand Canyon National Park
+2023-07-01,52,Grand Canyon National Park
+2023-08-01,50,Grand Canyon National Park
+2023-09-01,47,Grand Canyon National Park
+2023-10-01,43,Grand Canyon National Park
+2023-11-01,45,Grand Canyon National Park
+2023-12-01,43,Grand Canyon National Park
+2024-01-01,50,Grand Canyon National Park
+2024-02-01,54,Grand Canyon National Park
+2024-03-01,58,Grand Canyon National Park
+2024-04-01,55,Grand Canyon National Park
+2024-05-01,58,Grand Canyon National Park
+2024-06-01,52,Grand Canyon National Park
+2024-07-01,41,Grand Canyon National Park
+2024-08-01,43,Grand Canyon National Park
+2024-09-01,46,Grand Canyon National Park
+2024-10-01,39,Grand Canyon National Park
+2024-11-01,34,Grand Canyon National Park
+2024-12-01,36,Grand Canyon National Park
+2004-01-01,27,Zion National Park
+2004-02-01,28,Zion National Park
+2004-03-01,42,Zion National Park
+2004-04-01,43,Zion National Park
+2004-05-01,46,Zion National Park
+2004-06-01,42,Zion National Park
+2004-07-01,41,Zion National Park
+2004-08-01,38,Zion National Park
+2004-09-01,35,Zion National Park
+2004-10-01,29,Zion National Park
+2004-11-01,23,Zion National Park
+2004-12-01,25,Zion National Park
+2005-01-01,25,Zion National Park
+2005-02-01,28,Zion National Park
+2005-03-01,41,Zion National Park
+2005-04-01,38,Zion National Park
+2005-05-01,43,Zion National Park
+2005-06-01,45,Zion National Park
+2005-07-01,37,Zion National Park
+2005-08-01,34,Zion National Park
+2005-09-01,27,Zion National Park
+2005-10-01,24,Zion National Park
+2005-11-01,19,Zion National Park
+2005-12-01,19,Zion National Park
+2006-01-01,23,Zion National Park
+2006-02-01,27,Zion National Park
+2006-03-01,33,Zion National Park
+2006-04-01,38,Zion National Park
+2006-05-01,37,Zion National Park
+2006-06-01,38,Zion National Park
+2006-07-01,34,Zion National Park
+2006-08-01,31,Zion National Park
+2006-09-01,26,Zion National Park
+2006-10-01,26,Zion National Park
+2006-11-01,20,Zion National Park
+2006-12-01,19,Zion National Park
+2007-01-01,21,Zion National Park
+2007-02-01,26,Zion National Park
+2007-03-01,34,Zion National Park
+2007-04-01,36,Zion National Park
+2007-05-01,36,Zion National Park
+2007-06-01,35,Zion National Park
+2007-07-01,34,Zion National Park
+2007-08-01,27,Zion National Park
+2007-09-01,25,Zion National Park
+2007-10-01,23,Zion National Park
+2007-11-01,18,Zion National Park
+2007-12-01,17,Zion National Park
+2008-01-01,20,Zion National Park
+2008-02-01,21,Zion National Park
+2008-03-01,32,Zion National Park
+2008-04-01,31,Zion National Park
+2008-05-01,32,Zion National Park
+2008-06-01,29,Zion National Park
+2008-07-01,27,Zion National Park
+2008-08-01,26,Zion National Park
+2008-09-01,23,Zion National Park
+2008-10-01,20,Zion National Park
+2008-11-01,17,Zion National Park
+2008-12-01,16,Zion National Park
+2009-01-01,17,Zion National Park
+2009-02-01,20,Zion National Park
+2009-03-01,31,Zion National Park
+2009-04-01,34,Zion National Park
+2009-05-01,38,Zion National Park
+2009-06-01,39,Zion National Park
+2009-07-01,35,Zion National Park
+2009-08-01,31,Zion National Park
+2009-09-01,29,Zion National Park
+2009-10-01,29,Zion National Park
+2009-11-01,20,Zion National Park
+2009-12-01,15,Zion National Park
+2010-01-01,21,Zion National Park
+2010-02-01,22,Zion National Park
+2010-03-01,31,Zion National Park
+2010-04-01,34,Zion National Park
+2010-05-01,38,Zion National Park
+2010-06-01,36,Zion National Park
+2010-07-01,32,Zion National Park
+2010-08-01,28,Zion National Park
+2010-09-01,23,Zion National Park
+2010-10-01,20,Zion National Park
+2010-11-01,15,Zion National Park
+2010-12-01,14,Zion National Park
+2011-01-01,18,Zion National Park
+2011-02-01,21,Zion National Park
+2011-03-01,29,Zion National Park
+2011-04-01,32,Zion National Park
+2011-05-01,34,Zion National Park
+2011-06-01,35,Zion National Park
+2011-07-01,33,Zion National Park
+2011-08-01,30,Zion National Park
+2011-09-01,27,Zion National Park
+2011-10-01,23,Zion National Park
+2011-11-01,18,Zion National Park
+2011-12-01,16,Zion National Park
+2012-01-01,21,Zion National Park
+2012-02-01,23,Zion National Park
+2012-03-01,28,Zion National Park
+2012-04-01,33,Zion National Park
+2012-05-01,35,Zion National Park
+2012-06-01,38,Zion National Park
+2012-07-01,33,Zion National Park
+2012-08-01,32,Zion National Park
+2012-09-01,27,Zion National Park
+2012-10-01,25,Zion National Park
+2012-11-01,18,Zion National Park
+2012-12-01,17,Zion National Park
+2013-01-01,20,Zion National Park
+2013-02-01,23,Zion National Park
+2013-03-01,35,Zion National Park
+2013-04-01,32,Zion National Park
+2013-05-01,37,Zion National Park
+2013-06-01,37,Zion National Park
+2013-07-01,36,Zion National Park
+2013-08-01,36,Zion National Park
+2013-09-01,28,Zion National Park
+2013-10-01,27,Zion National Park
+2013-11-01,24,Zion National Park
+2013-12-01,19,Zion National Park
+2014-01-01,23,Zion National Park
+2014-02-01,26,Zion National Park
+2014-03-01,35,Zion National Park
+2014-04-01,42,Zion National Park
+2014-05-01,41,Zion National Park
+2014-06-01,38,Zion National Park
+2014-07-01,41,Zion National Park
+2014-08-01,37,Zion National Park
+2014-09-01,32,Zion National Park
+2014-10-01,26,Zion National Park
+2014-11-01,25,Zion National Park
+2014-12-01,24,Zion National Park
+2015-01-01,26,Zion National Park
+2015-02-01,32,Zion National Park
+2015-03-01,50,Zion National Park
+2015-04-01,49,Zion National Park
+2015-05-01,51,Zion National Park
+2015-06-01,52,Zion National Park
+2015-07-01,56,Zion National Park
+2015-08-01,49,Zion National Park
+2015-09-01,58,Zion National Park
+2015-10-01,35,Zion National Park
+2015-11-01,30,Zion National Park
+2015-12-01,25,Zion National Park
+2016-01-01,28,Zion National Park
+2016-02-01,38,Zion National Park
+2016-03-01,59,Zion National Park
+2016-04-01,53,Zion National Park
+2016-05-01,62,Zion National Park
+2016-06-01,58,Zion National Park
+2016-07-01,56,Zion National Park
+2016-08-01,53,Zion National Park
+2016-09-01,49,Zion National Park
+2016-10-01,41,Zion National Park
+2016-11-01,35,Zion National Park
+2016-12-01,33,Zion National Park
+2017-01-01,38,Zion National Park
+2017-02-01,41,Zion National Park
+2017-03-01,59,Zion National Park
+2017-04-01,62,Zion National Park
+2017-05-01,63,Zion National Park
+2017-06-01,65,Zion National Park
+2017-07-01,62,Zion National Park
+2017-08-01,55,Zion National Park
+2017-09-01,50,Zion National Park
+2017-10-01,45,Zion National Park
+2017-11-01,38,Zion National Park
+2017-12-01,35,Zion National Park
+2018-01-01,42,Zion National Park
+2018-02-01,51,Zion National Park
+2018-03-01,63,Zion National Park
+2018-04-01,59,Zion National Park
+2018-05-01,64,Zion National Park
+2018-06-01,62,Zion National Park
+2018-07-01,61,Zion National Park
+2018-08-01,56,Zion National Park
+2018-09-01,50,Zion National Park
+2018-10-01,43,Zion National Park
+2018-11-01,37,Zion National Park
+2018-12-01,34,Zion National Park
+2019-01-01,38,Zion National Park
+2019-02-01,42,Zion National Park
+2019-03-01,58,Zion National Park
+2019-04-01,60,Zion National Park
+2019-05-01,68,Zion National Park
+2019-06-01,65,Zion National Park
+2019-07-01,63,Zion National Park
+2019-08-01,59,Zion National Park
+2019-09-01,55,Zion National Park
+2019-10-01,48,Zion National Park
+2019-11-01,46,Zion National Park
+2019-12-01,36,Zion National Park
+2020-01-01,42,Zion National Park
+2020-02-01,47,Zion National Park
+2020-03-01,44,Zion National Park
+2020-04-01,23,Zion National Park
+2020-05-01,59,Zion National Park
+2020-06-01,78,Zion National Park
+2020-07-01,83,Zion National Park
+2020-08-01,79,Zion National Park
+2020-09-01,81,Zion National Park
+2020-10-01,85,Zion National Park
+2020-11-01,46,Zion National Park
+2020-12-01,41,Zion National Park
+2021-01-01,50,Zion National Park
+2021-02-01,57,Zion National Park
+2021-03-01,78,Zion National Park
+2021-04-01,84,Zion National Park
+2021-05-01,90,Zion National Park
+2021-06-01,100,Zion National Park
+2021-07-01,79,Zion National Park
+2021-08-01,55,Zion National Park
+2021-09-01,59,Zion National Park
+2021-10-01,49,Zion National Park
+2021-11-01,39,Zion National Park
+2021-12-01,37,Zion National Park
+2022-01-01,57,Zion National Park
+2022-02-01,62,Zion National Park
+2022-03-01,70,Zion National Park
+2022-04-01,70,Zion National Park
+2022-05-01,68,Zion National Park
+2022-06-01,67,Zion National Park
+2022-07-01,61,Zion National Park
+2022-08-01,70,Zion National Park
+2022-09-01,53,Zion National Park
+2022-10-01,55,Zion National Park
+2022-11-01,47,Zion National Park
+2022-12-01,37,Zion National Park
+2023-01-01,47,Zion National Park
+2023-02-01,50,Zion National Park
+2023-03-01,63,Zion National Park
+2023-04-01,63,Zion National Park
+2023-05-01,83,Zion National Park
+2023-06-01,70,Zion National Park
+2023-07-01,61,Zion National Park
+2023-08-01,50,Zion National Park
+2023-09-01,51,Zion National Park
+2023-10-01,46,Zion National Park
+2023-11-01,40,Zion National Park
+2023-12-01,40,Zion National Park
+2024-01-01,49,Zion National Park
+2024-02-01,51,Zion National Park
+2024-03-01,61,Zion National Park
+2024-04-01,58,Zion National Park
+2024-05-01,64,Zion National Park
+2024-06-01,64,Zion National Park
+2024-07-01,52,Zion National Park
+2024-08-01,52,Zion National Park
+2024-09-01,55,Zion National Park
+2024-10-01,48,Zion National Park
+2024-11-01,38,Zion National Park
+2024-12-01,36,Zion National Park
+2004-01-01,34,Rocky Mountain National Park
+2004-02-01,33,Rocky Mountain National Park
+2004-03-01,35,Rocky Mountain National Park
+2004-04-01,45,Rocky Mountain National Park
+2004-05-01,73,Rocky Mountain National Park
+2004-06-01,90,Rocky Mountain National Park
+2004-07-01,88,Rocky Mountain National Park
+2004-08-01,68,Rocky Mountain National Park
+2004-09-01,49,Rocky Mountain National Park
+2004-10-01,35,Rocky Mountain National Park
+2004-11-01,24,Rocky Mountain National Park
+2004-12-01,23,Rocky Mountain National Park
+2005-01-01,30,Rocky Mountain National Park
+2005-02-01,28,Rocky Mountain National Park
+2005-03-01,33,Rocky Mountain National Park
+2005-04-01,39,Rocky Mountain National Park
+2005-05-01,71,Rocky Mountain National Park
+2005-06-01,77,Rocky Mountain National Park
+2005-07-01,83,Rocky Mountain National Park
+2005-08-01,86,Rocky Mountain National Park
+2005-09-01,45,Rocky Mountain National Park
+2005-10-01,36,Rocky Mountain National Park
+2005-11-01,20,Rocky Mountain National Park
+2005-12-01,20,Rocky Mountain National Park
+2006-01-01,28,Rocky Mountain National Park
+2006-02-01,25,Rocky Mountain National Park
+2006-03-01,30,Rocky Mountain National Park
+2006-04-01,41,Rocky Mountain National Park
+2006-05-01,53,Rocky Mountain National Park
+2006-06-01,70,Rocky Mountain National Park
+2006-07-01,68,Rocky Mountain National Park
+2006-08-01,58,Rocky Mountain National Park
+2006-09-01,47,Rocky Mountain National Park
+2006-10-01,28,Rocky Mountain National Park
+2006-11-01,17,Rocky Mountain National Park
+2006-12-01,18,Rocky Mountain National Park
+2007-01-01,24,Rocky Mountain National Park
+2007-02-01,22,Rocky Mountain National Park
+2007-03-01,29,Rocky Mountain National Park
+2007-04-01,34,Rocky Mountain National Park
+2007-05-01,52,Rocky Mountain National Park
+2007-06-01,65,Rocky Mountain National Park
+2007-07-01,67,Rocky Mountain National Park
+2007-08-01,52,Rocky Mountain National Park
+2007-09-01,42,Rocky Mountain National Park
+2007-10-01,26,Rocky Mountain National Park
+2007-11-01,18,Rocky Mountain National Park
+2007-12-01,17,Rocky Mountain National Park
+2008-01-01,23,Rocky Mountain National Park
+2008-02-01,21,Rocky Mountain National Park
+2008-03-01,25,Rocky Mountain National Park
+2008-04-01,29,Rocky Mountain National Park
+2008-05-01,44,Rocky Mountain National Park
+2008-06-01,53,Rocky Mountain National Park
+2008-07-01,62,Rocky Mountain National Park
+2008-08-01,48,Rocky Mountain National Park
+2008-09-01,34,Rocky Mountain National Park
+2008-10-01,24,Rocky Mountain National Park
+2008-11-01,15,Rocky Mountain National Park
+2008-12-01,15,Rocky Mountain National Park
+2009-01-01,20,Rocky Mountain National Park
+2009-02-01,21,Rocky Mountain National Park
+2009-03-01,24,Rocky Mountain National Park
+2009-04-01,26,Rocky Mountain National Park
+2009-05-01,44,Rocky Mountain National Park
+2009-06-01,59,Rocky Mountain National Park
+2009-07-01,67,Rocky Mountain National Park
+2009-08-01,48,Rocky Mountain National Park
+2009-09-01,40,Rocky Mountain National Park
+2009-10-01,32,Rocky Mountain National Park
+2009-11-01,19,Rocky Mountain National Park
+2009-12-01,14,Rocky Mountain National Park
+2010-01-01,19,Rocky Mountain National Park
+2010-02-01,20,Rocky Mountain National Park
+2010-03-01,22,Rocky Mountain National Park
+2010-04-01,26,Rocky Mountain National Park
+2010-05-01,40,Rocky Mountain National Park
+2010-06-01,58,Rocky Mountain National Park
+2010-07-01,58,Rocky Mountain National Park
+2010-08-01,42,Rocky Mountain National Park
+2010-09-01,37,Rocky Mountain National Park
+2010-10-01,27,Rocky Mountain National Park
+2010-11-01,17,Rocky Mountain National Park
+2010-12-01,15,Rocky Mountain National Park
+2011-01-01,20,Rocky Mountain National Park
+2011-02-01,17,Rocky Mountain National Park
+2011-03-01,21,Rocky Mountain National Park
+2011-04-01,25,Rocky Mountain National Park
+2011-05-01,37,Rocky Mountain National Park
+2011-06-01,59,Rocky Mountain National Park
+2011-07-01,62,Rocky Mountain National Park
+2011-08-01,50,Rocky Mountain National Park
+2011-09-01,43,Rocky Mountain National Park
+2011-10-01,30,Rocky Mountain National Park
+2011-11-01,22,Rocky Mountain National Park
+2011-12-01,19,Rocky Mountain National Park
+2012-01-01,23,Rocky Mountain National Park
+2012-02-01,22,Rocky Mountain National Park
+2012-03-01,24,Rocky Mountain National Park
+2012-04-01,29,Rocky Mountain National Park
+2012-05-01,42,Rocky Mountain National Park
+2012-06-01,53,Rocky Mountain National Park
+2012-07-01,47,Rocky Mountain National Park
+2012-08-01,43,Rocky Mountain National Park
+2012-09-01,34,Rocky Mountain National Park
+2012-10-01,25,Rocky Mountain National Park
+2012-11-01,13,Rocky Mountain National Park
+2012-12-01,16,Rocky Mountain National Park
+2013-01-01,18,Rocky Mountain National Park
+2013-02-01,19,Rocky Mountain National Park
+2013-03-01,20,Rocky Mountain National Park
+2013-04-01,22,Rocky Mountain National Park
+2013-05-01,37,Rocky Mountain National Park
+2013-06-01,49,Rocky Mountain National Park
+2013-07-01,43,Rocky Mountain National Park
+2013-08-01,41,Rocky Mountain National Park
+2013-09-01,36,Rocky Mountain National Park
+2013-10-01,20,Rocky Mountain National Park
+2013-11-01,14,Rocky Mountain National Park
+2013-12-01,14,Rocky Mountain National Park
+2014-01-01,19,Rocky Mountain National Park
+2014-02-01,15,Rocky Mountain National Park
+2014-03-01,21,Rocky Mountain National Park
+2014-04-01,24,Rocky Mountain National Park
+2014-05-01,36,Rocky Mountain National Park
+2014-06-01,48,Rocky Mountain National Park
+2014-07-01,63,Rocky Mountain National Park
+2014-08-01,46,Rocky Mountain National Park
+2014-09-01,37,Rocky Mountain National Park
+2014-10-01,27,Rocky Mountain National Park
+2014-11-01,17,Rocky Mountain National Park
+2014-12-01,16,Rocky Mountain National Park
+2015-01-01,21,Rocky Mountain National Park
+2015-02-01,19,Rocky Mountain National Park
+2015-03-01,25,Rocky Mountain National Park
+2015-04-01,29,Rocky Mountain National Park
+2015-05-01,40,Rocky Mountain National Park
+2015-06-01,48,Rocky Mountain National Park
+2015-07-01,58,Rocky Mountain National Park
+2015-08-01,53,Rocky Mountain National Park
+2015-09-01,41,Rocky Mountain National Park
+2015-10-01,29,Rocky Mountain National Park
+2015-11-01,19,Rocky Mountain National Park
+2015-12-01,16,Rocky Mountain National Park
+2016-01-01,20,Rocky Mountain National Park
+2016-02-01,21,Rocky Mountain National Park
+2016-03-01,26,Rocky Mountain National Park
+2016-04-01,31,Rocky Mountain National Park
+2016-05-01,42,Rocky Mountain National Park
+2016-06-01,58,Rocky Mountain National Park
+2016-07-01,59,Rocky Mountain National Park
+2016-08-01,48,Rocky Mountain National Park
+2016-09-01,42,Rocky Mountain National Park
+2016-10-01,33,Rocky Mountain National Park
+2016-11-01,22,Rocky Mountain National Park
+2016-12-01,18,Rocky Mountain National Park
+2017-01-01,22,Rocky Mountain National Park
+2017-02-01,25,Rocky Mountain National Park
+2017-03-01,29,Rocky Mountain National Park
+2017-04-01,31,Rocky Mountain National Park
+2017-05-01,44,Rocky Mountain National Park
+2017-06-01,63,Rocky Mountain National Park
+2017-07-01,69,Rocky Mountain National Park
+2017-08-01,48,Rocky Mountain National Park
+2017-09-01,42,Rocky Mountain National Park
+2017-10-01,30,Rocky Mountain National Park
+2017-11-01,22,Rocky Mountain National Park
+2017-12-01,21,Rocky Mountain National Park
+2018-01-01,27,Rocky Mountain National Park
+2018-02-01,25,Rocky Mountain National Park
+2018-03-01,31,Rocky Mountain National Park
+2018-04-01,33,Rocky Mountain National Park
+2018-05-01,49,Rocky Mountain National Park
+2018-06-01,68,Rocky Mountain National Park
+2018-07-01,79,Rocky Mountain National Park
+2018-08-01,60,Rocky Mountain National Park
+2018-09-01,48,Rocky Mountain National Park
+2018-10-01,33,Rocky Mountain National Park
+2018-11-01,21,Rocky Mountain National Park
+2018-12-01,23,Rocky Mountain National Park
+2019-01-01,25,Rocky Mountain National Park
+2019-02-01,26,Rocky Mountain National Park
+2019-03-01,31,Rocky Mountain National Park
+2019-04-01,33,Rocky Mountain National Park
+2019-05-01,52,Rocky Mountain National Park
+2019-06-01,74,Rocky Mountain National Park
+2019-07-01,81,Rocky Mountain National Park
+2019-08-01,66,Rocky Mountain National Park
+2019-09-01,52,Rocky Mountain National Park
+2019-10-01,34,Rocky Mountain National Park
+2019-11-01,21,Rocky Mountain National Park
+2019-12-01,21,Rocky Mountain National Park
+2020-01-01,28,Rocky Mountain National Park
+2020-02-01,25,Rocky Mountain National Park
+2020-03-01,21,Rocky Mountain National Park
+2020-04-01,17,Rocky Mountain National Park
+2020-05-01,52,Rocky Mountain National Park
+2020-06-01,83,Rocky Mountain National Park
+2020-07-01,100,Rocky Mountain National Park
+2020-08-01,87,Rocky Mountain National Park
+2020-09-01,83,Rocky Mountain National Park
+2020-10-01,55,Rocky Mountain National Park
+2020-11-01,24,Rocky Mountain National Park
+2020-12-01,24,Rocky Mountain National Park
+2021-01-01,28,Rocky Mountain National Park
+2021-02-01,24,Rocky Mountain National Park
+2021-03-01,29,Rocky Mountain National Park
+2021-04-01,38,Rocky Mountain National Park
+2021-05-01,63,Rocky Mountain National Park
+2021-06-01,95,Rocky Mountain National Park
+2021-07-01,90,Rocky Mountain National Park
+2021-08-01,68,Rocky Mountain National Park
+2021-09-01,64,Rocky Mountain National Park
+2021-10-01,42,Rocky Mountain National Park
+2021-11-01,24,Rocky Mountain National Park
+2021-12-01,24,Rocky Mountain National Park
+2022-01-01,29,Rocky Mountain National Park
+2022-02-01,29,Rocky Mountain National Park
+2022-03-01,32,Rocky Mountain National Park
+2022-04-01,42,Rocky Mountain National Park
+2022-05-01,63,Rocky Mountain National Park
+2022-06-01,83,Rocky Mountain National Park
+2022-07-01,90,Rocky Mountain National Park
+2022-08-01,76,Rocky Mountain National Park
+2022-09-01,67,Rocky Mountain National Park
+2022-10-01,44,Rocky Mountain National Park
+2022-11-01,21,Rocky Mountain National Park
+2022-12-01,22,Rocky Mountain National Park
+2023-01-01,26,Rocky Mountain National Park
+2023-02-01,27,Rocky Mountain National Park
+2023-03-01,29,Rocky Mountain National Park
+2023-04-01,34,Rocky Mountain National Park
+2023-05-01,57,Rocky Mountain National Park
+2023-06-01,81,Rocky Mountain National Park
+2023-07-01,91,Rocky Mountain National Park
+2023-08-01,68,Rocky Mountain National Park
+2023-09-01,67,Rocky Mountain National Park
+2023-10-01,42,Rocky Mountain National Park
+2023-11-01,24,Rocky Mountain National Park
+2023-12-01,23,Rocky Mountain National Park
+2024-01-01,27,Rocky Mountain National Park
+2024-02-01,28,Rocky Mountain National Park
+2024-03-01,32,Rocky Mountain National Park
+2024-04-01,37,Rocky Mountain National Park
+2024-05-01,64,Rocky Mountain National Park
+2024-06-01,76,Rocky Mountain National Park
+2024-07-01,82,Rocky Mountain National Park
+2024-08-01,66,Rocky Mountain National Park
+2024-09-01,60,Rocky Mountain National Park
+2024-10-01,38,Rocky Mountain National Park
+2024-11-01,21,Rocky Mountain National Park
+2024-12-01,23,Rocky Mountain National Park
+2004-01-01,38,Yosemite National Park
+2004-02-01,44,Yosemite National Park
+2004-03-01,54,Yosemite National Park
+2004-04-01,64,Yosemite National Park
+2004-05-01,73,Yosemite National Park
+2004-06-01,68,Yosemite National Park
+2004-07-01,59,Yosemite National Park
+2004-08-01,54,Yosemite National Park
+2004-09-01,43,Yosemite National Park
+2004-10-01,40,Yosemite National Park
+2004-11-01,33,Yosemite National Park
+2004-12-01,30,Yosemite National Park
+2005-01-01,34,Yosemite National Park
+2005-02-01,43,Yosemite National Park
+2005-03-01,48,Yosemite National Park
+2005-04-01,56,Yosemite National Park
+2005-05-01,86,Yosemite National Park
+2005-06-01,75,Yosemite National Park
+2005-07-01,58,Yosemite National Park
+2005-08-01,54,Yosemite National Park
+2005-09-01,39,Yosemite National Park
+2005-10-01,39,Yosemite National Park
+2005-11-01,27,Yosemite National Park
+2005-12-01,27,Yosemite National Park
+2006-01-01,32,Yosemite National Park
+2006-02-01,35,Yosemite National Park
+2006-03-01,38,Yosemite National Park
+2006-04-01,49,Yosemite National Park
+2006-05-01,61,Yosemite National Park
+2006-06-01,55,Yosemite National Park
+2006-07-01,50,Yosemite National Park
+2006-08-01,45,Yosemite National Park
+2006-09-01,35,Yosemite National Park
+2006-10-01,29,Yosemite National Park
+2006-11-01,24,Yosemite National Park
+2006-12-01,23,Yosemite National Park
+2007-01-01,30,Yosemite National Park
+2007-02-01,29,Yosemite National Park
+2007-03-01,37,Yosemite National Park
+2007-04-01,43,Yosemite National Park
+2007-05-01,50,Yosemite National Park
+2007-06-01,50,Yosemite National Park
+2007-07-01,42,Yosemite National Park
+2007-08-01,36,Yosemite National Park
+2007-09-01,31,Yosemite National Park
+2007-10-01,26,Yosemite National Park
+2007-11-01,22,Yosemite National Park
+2007-12-01,23,Yosemite National Park
+2008-01-01,35,Yosemite National Park
+2008-02-01,34,Yosemite National Park
+2008-03-01,40,Yosemite National Park
+2008-04-01,44,Yosemite National Park
+2008-05-01,52,Yosemite National Park
+2008-06-01,39,Yosemite National Park
+2008-07-01,43,Yosemite National Park
+2008-08-01,28,Yosemite National Park
+2008-09-01,27,Yosemite National Park
+2008-10-01,23,Yosemite National Park
+2008-11-01,18,Yosemite National Park
+2008-12-01,17,Yosemite National Park
+2009-01-01,20,Yosemite National Park
+2009-02-01,23,Yosemite National Park
+2009-03-01,31,Yosemite National Park
+2009-04-01,43,Yosemite National Park
+2009-05-01,52,Yosemite National Park
+2009-06-01,55,Yosemite National Park
+2009-07-01,51,Yosemite National Park
+2009-08-01,47,Yosemite National Park
+2009-09-01,48,Yosemite National Park
+2009-10-01,41,Yosemite National Park
+2009-11-01,38,Yosemite National Park
+2009-12-01,36,Yosemite National Park
+2010-01-01,49,Yosemite National Park
+2010-02-01,48,Yosemite National Park
+2010-03-01,53,Yosemite National Park
+2010-04-01,58,Yosemite National Park
+2010-05-01,70,Yosemite National Park
+2010-06-01,72,Yosemite National Park
+2010-07-01,73,Yosemite National Park
+2010-08-01,49,Yosemite National Park
+2010-09-01,42,Yosemite National Park
+2010-10-01,43,Yosemite National Park
+2010-11-01,42,Yosemite National Park
+2010-12-01,33,Yosemite National Park
+2011-01-01,45,Yosemite National Park
+2011-02-01,35,Yosemite National Park
+2011-03-01,34,Yosemite National Park
+2011-04-01,33,Yosemite National Park
+2011-05-01,42,Yosemite National Park
+2011-06-01,47,Yosemite National Park
+2011-07-01,51,Yosemite National Park
+2011-08-01,38,Yosemite National Park
+2011-09-01,28,Yosemite National Park
+2011-10-01,24,Yosemite National Park
+2011-11-01,19,Yosemite National Park
+2011-12-01,19,Yosemite National Park
+2012-01-01,27,Yosemite National Park
+2012-02-01,28,Yosemite National Park
+2012-03-01,29,Yosemite National Park
+2012-04-01,30,Yosemite National Park
+2012-05-01,39,Yosemite National Park
+2012-06-01,39,Yosemite National Park
+2012-07-01,35,Yosemite National Park
+2012-08-01,34,Yosemite National Park
+2012-09-01,32,Yosemite National Park
+2012-10-01,19,Yosemite National Park
+2012-11-01,17,Yosemite National Park
+2012-12-01,17,Yosemite National Park
+2013-01-01,21,Yosemite National Park
+2013-02-01,23,Yosemite National Park
+2013-03-01,26,Yosemite National Park
+2013-04-01,27,Yosemite National Park
+2013-05-01,32,Yosemite National Park
+2013-06-01,39,Yosemite National Park
+2013-07-01,34,Yosemite National Park
+2013-08-01,49,Yosemite National Park
+2013-09-01,27,Yosemite National Park
+2013-10-01,100,Yosemite National Park
+2013-11-01,26,Yosemite National Park
+2013-12-01,24,Yosemite National Park
+2014-01-01,30,Yosemite National Park
+2014-02-01,32,Yosemite National Park
+2014-03-01,38,Yosemite National Park
+2014-04-01,50,Yosemite National Park
+2014-05-01,52,Yosemite National Park
+2014-06-01,55,Yosemite National Park
+2014-07-01,61,Yosemite National Park
+2014-08-01,42,Yosemite National Park
+2014-09-01,33,Yosemite National Park
+2014-10-01,30,Yosemite National Park
+2014-11-01,29,Yosemite National Park
+2014-12-01,30,Yosemite National Park
+2015-01-01,42,Yosemite National Park
+2015-02-01,38,Yosemite National Park
+2015-03-01,32,Yosemite National Park
+2015-04-01,32,Yosemite National Park
+2015-05-01,36,Yosemite National Park
+2015-06-01,36,Yosemite National Park
+2015-07-01,39,Yosemite National Park
+2015-08-01,34,Yosemite National Park
+2015-09-01,28,Yosemite National Park
+2015-10-01,25,Yosemite National Park
+2015-11-01,23,Yosemite National Park
+2015-12-01,26,Yosemite National Park
+2016-01-01,27,Yosemite National Park
+2016-02-01,28,Yosemite National Park
+2016-03-01,36,Yosemite National Park
+2016-04-01,41,Yosemite National Park
+2016-05-01,51,Yosemite National Park
+2016-06-01,51,Yosemite National Park
+2016-07-01,44,Yosemite National Park
+2016-08-01,36,Yosemite National Park
+2016-09-01,34,Yosemite National Park
+2016-10-01,28,Yosemite National Park
+2016-11-01,23,Yosemite National Park
+2016-12-01,22,Yosemite National Park
+2017-01-01,32,Yosemite National Park
+2017-02-01,30,Yosemite National Park
+2017-03-01,36,Yosemite National Park
+2017-04-01,42,Yosemite National Park
+2017-05-01,46,Yosemite National Park
+2017-06-01,49,Yosemite National Park
+2017-07-01,47,Yosemite National Park
+2017-08-01,36,Yosemite National Park
+2017-09-01,35,Yosemite National Park
+2017-10-01,24,Yosemite National Park
+2017-11-01,22,Yosemite National Park
+2017-12-01,22,Yosemite National Park
+2018-01-01,29,Yosemite National Park
+2018-02-01,28,Yosemite National Park
+2018-03-01,32,Yosemite National Park
+2018-04-01,42,Yosemite National Park
+2018-05-01,40,Yosemite National Park
+2018-06-01,44,Yosemite National Park
+2018-07-01,55,Yosemite National Park
+2018-08-01,41,Yosemite National Park
+2018-09-01,28,Yosemite National Park
+2018-10-01,32,Yosemite National Park
+2018-11-01,25,Yosemite National Park
+2018-12-01,28,Yosemite National Park
+2019-01-01,31,Yosemite National Park
+2019-02-01,33,Yosemite National Park
+2019-03-01,37,Yosemite National Park
+2019-04-01,38,Yosemite National Park
+2019-05-01,43,Yosemite National Park
+2019-06-01,45,Yosemite National Park
+2019-07-01,44,Yosemite National Park
+2019-08-01,40,Yosemite National Park
+2019-09-01,35,Yosemite National Park
+2019-10-01,28,Yosemite National Park
+2019-11-01,23,Yosemite National Park
+2019-12-01,22,Yosemite National Park
+2020-01-01,32,Yosemite National Park
+2020-02-01,29,Yosemite National Park
+2020-03-01,24,Yosemite National Park
+2020-04-01,18,Yosemite National Park
+2020-05-01,33,Yosemite National Park
+2020-06-01,50,Yosemite National Park
+2020-07-01,46,Yosemite National Park
+2020-08-01,41,Yosemite National Park
+2020-09-01,34,Yosemite National Park
+2020-10-01,25,Yosemite National Park
+2020-11-01,20,Yosemite National Park
+2020-12-01,20,Yosemite National Park
+2021-01-01,22,Yosemite National Park
+2021-02-01,25,Yosemite National Park
+2021-03-01,37,Yosemite National Park
+2021-04-01,44,Yosemite National Park
+2021-05-01,50,Yosemite National Park
+2021-06-01,49,Yosemite National Park
+2021-07-01,45,Yosemite National Park
+2021-08-01,38,Yosemite National Park
+2021-09-01,35,Yosemite National Park
+2021-10-01,31,Yosemite National Park
+2021-11-01,23,Yosemite National Park
+2021-12-01,22,Yosemite National Park
+2022-01-01,33,Yosemite National Park
+2022-02-01,36,Yosemite National Park
+2022-03-01,39,Yosemite National Park
+2022-04-01,43,Yosemite National Park
+2022-05-01,46,Yosemite National Park
+2022-06-01,48,Yosemite National Park
+2022-07-01,57,Yosemite National Park
+2022-08-01,34,Yosemite National Park
+2022-09-01,35,Yosemite National Park
+2022-10-01,28,Yosemite National Park
+2022-11-01,25,Yosemite National Park
+2022-12-01,27,Yosemite National Park
+2023-01-01,34,Yosemite National Park
+2023-02-01,52,Yosemite National Park
+2023-03-01,49,Yosemite National Park
+2023-04-01,43,Yosemite National Park
+2023-05-01,57,Yosemite National Park
+2023-06-01,69,Yosemite National Park
+2023-07-01,73,Yosemite National Park
+2023-08-01,47,Yosemite National Park
+2023-09-01,43,Yosemite National Park
+2023-10-01,35,Yosemite National Park
+2023-11-01,36,Yosemite National Park
+2023-12-01,32,Yosemite National Park
+2024-01-01,40,Yosemite National Park
+2024-02-01,39,Yosemite National Park
+2024-03-01,43,Yosemite National Park
+2024-04-01,46,Yosemite National Park
+2024-05-01,55,Yosemite National Park
+2024-06-01,60,Yosemite National Park
+2024-07-01,56,Yosemite National Park
+2024-08-01,44,Yosemite National Park
+2024-09-01,39,Yosemite National Park
+2024-10-01,34,Yosemite National Park
+2024-11-01,28,Yosemite National Park
+2024-12-01,27,Yosemite National Park
+2004-01-01,30,Acadia National Park
+2004-02-01,22,Acadia National Park
+2004-03-01,37,Acadia National Park
+2004-04-01,37,Acadia National Park
+2004-05-01,65,Acadia National Park
+2004-06-01,76,Acadia National Park
+2004-07-01,79,Acadia National Park
+2004-08-01,73,Acadia National Park
+2004-09-01,40,Acadia National Park
+2004-10-01,24,Acadia National Park
+2004-11-01,13,Acadia National Park
+2004-12-01,16,Acadia National Park
+2005-01-01,21,Acadia National Park
+2005-02-01,24,Acadia National Park
+2005-03-01,27,Acadia National Park
+2005-04-01,39,Acadia National Park
+2005-05-01,49,Acadia National Park
+2005-06-01,62,Acadia National Park
+2005-07-01,70,Acadia National Park
+2005-08-01,59,Acadia National Park
+2005-09-01,31,Acadia National Park
+2005-10-01,24,Acadia National Park
+2005-11-01,15,Acadia National Park
+2005-12-01,15,Acadia National Park
+2006-01-01,21,Acadia National Park
+2006-02-01,19,Acadia National Park
+2006-03-01,24,Acadia National Park
+2006-04-01,34,Acadia National Park
+2006-05-01,42,Acadia National Park
+2006-06-01,52,Acadia National Park
+2006-07-01,57,Acadia National Park
+2006-08-01,45,Acadia National Park
+2006-09-01,27,Acadia National Park
+2006-10-01,21,Acadia National Park
+2006-11-01,13,Acadia National Park
+2006-12-01,11,Acadia National Park
+2007-01-01,16,Acadia National Park
+2007-02-01,15,Acadia National Park
+2007-03-01,22,Acadia National Park
+2007-04-01,27,Acadia National Park
+2007-05-01,42,Acadia National Park
+2007-06-01,48,Acadia National Park
+2007-07-01,51,Acadia National Park
+2007-08-01,48,Acadia National Park
+2007-09-01,30,Acadia National Park
+2007-10-01,22,Acadia National Park
+2007-11-01,13,Acadia National Park
+2007-12-01,10,Acadia National Park
+2008-01-01,16,Acadia National Park
+2008-02-01,16,Acadia National Park
+2008-03-01,19,Acadia National Park
+2008-04-01,25,Acadia National Park
+2008-05-01,32,Acadia National Park
+2008-06-01,39,Acadia National Park
+2008-07-01,46,Acadia National Park
+2008-08-01,41,Acadia National Park
+2008-09-01,23,Acadia National Park
+2008-10-01,17,Acadia National Park
+2008-11-01,10,Acadia National Park
+2008-12-01,10,Acadia National Park
+2009-01-01,14,Acadia National Park
+2009-02-01,16,Acadia National Park
+2009-03-01,19,Acadia National Park
+2009-04-01,22,Acadia National Park
+2009-05-01,33,Acadia National Park
+2009-06-01,48,Acadia National Park
+2009-07-01,55,Acadia National Park
+2009-08-01,69,Acadia National Park
+2009-09-01,85,Acadia National Park
+2009-10-01,25,Acadia National Park
+2009-11-01,14,Acadia National Park
+2009-12-01,11,Acadia National Park
+2010-01-01,17,Acadia National Park
+2010-02-01,18,Acadia National Park
+2010-03-01,23,Acadia National Park
+2010-04-01,29,Acadia National Park
+2010-05-01,40,Acadia National Park
+2010-06-01,56,Acadia National Park
+2010-07-01,70,Acadia National Park
+2010-08-01,60,Acadia National Park
+2010-09-01,33,Acadia National Park
+2010-10-01,21,Acadia National Park
+2010-11-01,11,Acadia National Park
+2010-12-01,10,Acadia National Park
+2011-01-01,16,Acadia National Park
+2011-02-01,17,Acadia National Park
+2011-03-01,19,Acadia National Park
+2011-04-01,25,Acadia National Park
+2011-05-01,35,Acadia National Park
+2011-06-01,49,Acadia National Park
+2011-07-01,64,Acadia National Park
+2011-08-01,53,Acadia National Park
+2011-09-01,34,Acadia National Park
+2011-10-01,24,Acadia National Park
+2011-11-01,12,Acadia National Park
+2011-12-01,12,Acadia National Park
+2012-01-01,16,Acadia National Park
+2012-02-01,17,Acadia National Park
+2012-03-01,20,Acadia National Park
+2012-04-01,26,Acadia National Park
+2012-05-01,45,Acadia National Park
+2012-06-01,47,Acadia National Park
+2012-07-01,53,Acadia National Park
+2012-08-01,54,Acadia National Park
+2012-09-01,40,Acadia National Park
+2012-10-01,20,Acadia National Park
+2012-11-01,16,Acadia National Park
+2012-12-01,11,Acadia National Park
+2013-01-01,17,Acadia National Park
+2013-02-01,16,Acadia National Park
+2013-03-01,18,Acadia National Park
+2013-04-01,32,Acadia National Park
+2013-05-01,40,Acadia National Park
+2013-06-01,52,Acadia National Park
+2013-07-01,56,Acadia National Park
+2013-08-01,51,Acadia National Park
+2013-09-01,35,Acadia National Park
+2013-10-01,31,Acadia National Park
+2013-11-01,11,Acadia National Park
+2013-12-01,11,Acadia National Park
+2014-01-01,16,Acadia National Park
+2014-02-01,16,Acadia National Park
+2014-03-01,20,Acadia National Park
+2014-04-01,26,Acadia National Park
+2014-05-01,38,Acadia National Park
+2014-06-01,53,Acadia National Park
+2014-07-01,60,Acadia National Park
+2014-08-01,56,Acadia National Park
+2014-09-01,38,Acadia National Park
+2014-10-01,23,Acadia National Park
+2014-11-01,12,Acadia National Park
+2014-12-01,12,Acadia National Park
+2015-01-01,19,Acadia National Park
+2015-02-01,18,Acadia National Park
+2015-03-01,24,Acadia National Park
+2015-04-01,30,Acadia National Park
+2015-05-01,44,Acadia National Park
+2015-06-01,52,Acadia National Park
+2015-07-01,66,Acadia National Park
+2015-08-01,62,Acadia National Park
+2015-09-01,42,Acadia National Park
+2015-10-01,26,Acadia National Park
+2015-11-01,15,Acadia National Park
+2015-12-01,15,Acadia National Park
+2016-01-01,18,Acadia National Park
+2016-02-01,26,Acadia National Park
+2016-03-01,27,Acadia National Park
+2016-04-01,37,Acadia National Park
+2016-05-01,56,Acadia National Park
+2016-06-01,59,Acadia National Park
+2016-07-01,82,Acadia National Park
+2016-08-01,67,Acadia National Park
+2016-09-01,44,Acadia National Park
+2016-10-01,33,Acadia National Park
+2016-11-01,17,Acadia National Park
+2016-12-01,15,Acadia National Park
+2017-01-01,24,Acadia National Park
+2017-02-01,27,Acadia National Park
+2017-03-01,29,Acadia National Park
+2017-04-01,35,Acadia National Park
+2017-05-01,47,Acadia National Park
+2017-06-01,63,Acadia National Park
+2017-07-01,77,Acadia National Park
+2017-08-01,63,Acadia National Park
+2017-09-01,46,Acadia National Park
+2017-10-01,35,Acadia National Park
+2017-11-01,18,Acadia National Park
+2017-12-01,17,Acadia National Park
+2018-01-01,24,Acadia National Park
+2018-02-01,27,Acadia National Park
+2018-03-01,28,Acadia National Park
+2018-04-01,35,Acadia National Park
+2018-05-01,50,Acadia National Park
+2018-06-01,70,Acadia National Park
+2018-07-01,80,Acadia National Park
+2018-08-01,74,Acadia National Park
+2018-09-01,47,Acadia National Park
+2018-10-01,37,Acadia National Park
+2018-11-01,17,Acadia National Park
+2018-12-01,17,Acadia National Park
+2019-01-01,27,Acadia National Park
+2019-02-01,26,Acadia National Park
+2019-03-01,29,Acadia National Park
+2019-04-01,36,Acadia National Park
+2019-05-01,48,Acadia National Park
+2019-06-01,70,Acadia National Park
+2019-07-01,83,Acadia National Park
+2019-08-01,72,Acadia National Park
+2019-09-01,51,Acadia National Park
+2019-10-01,37,Acadia National Park
+2019-11-01,17,Acadia National Park
+2019-12-01,17,Acadia National Park
+2020-01-01,26,Acadia National Park
+2020-02-01,28,Acadia National Park
+2020-03-01,22,Acadia National Park
+2020-04-01,21,Acadia National Park
+2020-05-01,33,Acadia National Park
+2020-06-01,57,Acadia National Park
+2020-07-01,79,Acadia National Park
+2020-08-01,81,Acadia National Park
+2020-09-01,67,Acadia National Park
+2020-10-01,45,Acadia National Park
+2020-11-01,17,Acadia National Park
+2020-12-01,17,Acadia National Park
+2021-01-01,23,Acadia National Park
+2021-02-01,25,Acadia National Park
+2021-03-01,38,Acadia National Park
+2021-04-01,47,Acadia National Park
+2021-05-01,75,Acadia National Park
+2021-06-01,97,Acadia National Park
+2021-07-01,100,Acadia National Park
+2021-08-01,86,Acadia National Park
+2021-09-01,65,Acadia National Park
+2021-10-01,43,Acadia National Park
+2021-11-01,20,Acadia National Park
+2021-12-01,20,Acadia National Park
+2022-01-01,33,Acadia National Park
+2022-02-01,38,Acadia National Park
+2022-03-01,41,Acadia National Park
+2022-04-01,56,Acadia National Park
+2022-05-01,73,Acadia National Park
+2022-06-01,89,Acadia National Park
+2022-07-01,97,Acadia National Park
+2022-08-01,88,Acadia National Park
+2022-09-01,72,Acadia National Park
+2022-10-01,51,Acadia National Park
+2022-11-01,22,Acadia National Park
+2022-12-01,22,Acadia National Park
+2023-01-01,32,Acadia National Park
+2023-02-01,34,Acadia National Park
+2023-03-01,35,Acadia National Park
+2023-04-01,47,Acadia National Park
+2023-05-01,68,Acadia National Park
+2023-06-01,89,Acadia National Park
+2023-07-01,92,Acadia National Park
+2023-08-01,80,Acadia National Park
+2023-09-01,72,Acadia National Park
+2023-10-01,50,Acadia National Park
+2023-11-01,25,Acadia National Park
+2023-12-01,23,Acadia National Park
+2024-01-01,35,Acadia National Park
+2024-02-01,35,Acadia National Park
+2024-03-01,39,Acadia National Park
+2024-04-01,48,Acadia National Park
+2024-05-01,71,Acadia National Park
+2024-06-01,93,Acadia National Park
+2024-07-01,95,Acadia National Park
+2024-08-01,86,Acadia National Park
+2024-09-01,72,Acadia National Park
+2024-10-01,53,Acadia National Park
+2024-11-01,26,Acadia National Park
+2024-12-01,25,Acadia National Park
+2004-01-01,32,Olympic National Park
+2004-02-01,49,Olympic National Park
+2004-03-01,42,Olympic National Park
+2004-04-01,66,Olympic National Park
+2004-05-01,68,Olympic National Park
+2004-06-01,89,Olympic National Park
+2004-07-01,100,Olympic National Park
+2004-08-01,86,Olympic National Park
+2004-09-01,46,Olympic National Park
+2004-10-01,22,Olympic National Park
+2004-11-01,28,Olympic National Park
+2004-12-01,21,Olympic National Park
+2005-01-01,27,Olympic National Park
+2005-02-01,37,Olympic National Park
+2005-03-01,55,Olympic National Park
+2005-04-01,46,Olympic National Park
+2005-05-01,65,Olympic National Park
+2005-06-01,69,Olympic National Park
+2005-07-01,79,Olympic National Park
+2005-08-01,65,Olympic National Park
+2005-09-01,35,Olympic National Park
+2005-10-01,24,Olympic National Park
+2005-11-01,24,Olympic National Park
+2005-12-01,23,Olympic National Park
+2006-01-01,33,Olympic National Park
+2006-02-01,31,Olympic National Park
+2006-03-01,37,Olympic National Park
+2006-04-01,41,Olympic National Park
+2006-05-01,63,Olympic National Park
+2006-06-01,68,Olympic National Park
+2006-07-01,77,Olympic National Park
+2006-08-01,64,Olympic National Park
+2006-09-01,39,Olympic National Park
+2006-10-01,25,Olympic National Park
+2006-11-01,20,Olympic National Park
+2006-12-01,17,Olympic National Park
+2007-01-01,25,Olympic National Park
+2007-02-01,26,Olympic National Park
+2007-03-01,36,Olympic National Park
+2007-04-01,41,Olympic National Park
+2007-05-01,56,Olympic National Park
+2007-06-01,61,Olympic National Park
+2007-07-01,66,Olympic National Park
+2007-08-01,54,Olympic National Park
+2007-09-01,31,Olympic National Park
+2007-10-01,22,Olympic National Park
+2007-11-01,20,Olympic National Park
+2007-12-01,18,Olympic National Park
+2008-01-01,23,Olympic National Park
+2008-02-01,27,Olympic National Park
+2008-03-01,31,Olympic National Park
+2008-04-01,35,Olympic National Park
+2008-05-01,48,Olympic National Park
+2008-06-01,51,Olympic National Park
+2008-07-01,55,Olympic National Park
+2008-08-01,51,Olympic National Park
+2008-09-01,30,Olympic National Park
+2008-10-01,20,Olympic National Park
+2008-11-01,17,Olympic National Park
+2008-12-01,16,Olympic National Park
+2009-01-01,21,Olympic National Park
+2009-02-01,26,Olympic National Park
+2009-03-01,28,Olympic National Park
+2009-04-01,32,Olympic National Park
+2009-05-01,42,Olympic National Park
+2009-06-01,58,Olympic National Park
+2009-07-01,57,Olympic National Park
+2009-08-01,53,Olympic National Park
+2009-09-01,33,Olympic National Park
+2009-10-01,25,Olympic National Park
+2009-11-01,19,Olympic National Park
+2009-12-01,18,Olympic National Park
+2010-01-01,24,Olympic National Park
+2010-02-01,29,Olympic National Park
+2010-03-01,32,Olympic National Park
+2010-04-01,34,Olympic National Park
+2010-05-01,42,Olympic National Park
+2010-06-01,48,Olympic National Park
+2010-07-01,51,Olympic National Park
+2010-08-01,44,Olympic National Park
+2010-09-01,27,Olympic National Park
+2010-10-01,20,Olympic National Park
+2010-11-01,14,Olympic National Park
+2010-12-01,12,Olympic National Park
+2011-01-01,20,Olympic National Park
+2011-02-01,20,Olympic National Park
+2011-03-01,22,Olympic National Park
+2011-04-01,26,Olympic National Park
+2011-05-01,41,Olympic National Park
+2011-06-01,45,Olympic National Park
+2011-07-01,61,Olympic National Park
+2011-08-01,52,Olympic National Park
+2011-09-01,37,Olympic National Park
+2011-10-01,21,Olympic National Park
+2011-11-01,17,Olympic National Park
+2011-12-01,14,Olympic National Park
+2012-01-01,16,Olympic National Park
+2012-02-01,19,Olympic National Park
+2012-03-01,20,Olympic National Park
+2012-04-01,26,Olympic National Park
+2012-05-01,34,Olympic National Park
+2012-06-01,39,Olympic National Park
+2012-07-01,58,Olympic National Park
+2012-08-01,49,Olympic National Park
+2012-09-01,28,Olympic National Park
+2012-10-01,17,Olympic National Park
+2012-11-01,12,Olympic National Park
+2012-12-01,14,Olympic National Park
+2013-01-01,18,Olympic National Park
+2013-02-01,21,Olympic National Park
+2013-03-01,24,Olympic National Park
+2013-04-01,25,Olympic National Park
+2013-05-01,38,Olympic National Park
+2013-06-01,42,Olympic National Park
+2013-07-01,53,Olympic National Park
+2013-08-01,47,Olympic National Park
+2013-09-01,24,Olympic National Park
+2013-10-01,19,Olympic National Park
+2013-11-01,16,Olympic National Park
+2013-12-01,14,Olympic National Park
+2014-01-01,22,Olympic National Park
+2014-02-01,25,Olympic National Park
+2014-03-01,27,Olympic National Park
+2014-04-01,28,Olympic National Park
+2014-05-01,39,Olympic National Park
+2014-06-01,50,Olympic National Park
+2014-07-01,59,Olympic National Park
+2014-08-01,54,Olympic National Park
+2014-09-01,32,Olympic National Park
+2014-10-01,20,Olympic National Park
+2014-11-01,17,Olympic National Park
+2014-12-01,17,Olympic National Park
+2015-01-01,23,Olympic National Park
+2015-02-01,25,Olympic National Park
+2015-03-01,30,Olympic National Park
+2015-04-01,35,Olympic National Park
+2015-05-01,48,Olympic National Park
+2015-06-01,56,Olympic National Park
+2015-07-01,64,Olympic National Park
+2015-08-01,57,Olympic National Park
+2015-09-01,36,Olympic National Park
+2015-10-01,23,Olympic National Park
+2015-11-01,22,Olympic National Park
+2015-12-01,26,Olympic National Park
+2016-01-01,25,Olympic National Park
+2016-02-01,27,Olympic National Park
+2016-03-01,33,Olympic National Park
+2016-04-01,41,Olympic National Park
+2016-05-01,52,Olympic National Park
+2016-06-01,60,Olympic National Park
+2016-07-01,64,Olympic National Park
+2016-08-01,63,Olympic National Park
+2016-09-01,39,Olympic National Park
+2016-10-01,26,Olympic National Park
+2016-11-01,22,Olympic National Park
+2016-12-01,22,Olympic National Park
+2017-01-01,30,Olympic National Park
+2017-02-01,32,Olympic National Park
+2017-03-01,43,Olympic National Park
+2017-04-01,45,Olympic National Park
+2017-05-01,55,Olympic National Park
+2017-06-01,68,Olympic National Park
+2017-07-01,74,Olympic National Park
+2017-08-01,55,Olympic National Park
+2017-09-01,43,Olympic National Park
+2017-10-01,30,Olympic National Park
+2017-11-01,23,Olympic National Park
+2017-12-01,23,Olympic National Park
+2018-01-01,30,Olympic National Park
+2018-02-01,34,Olympic National Park
+2018-03-01,39,Olympic National Park
+2018-04-01,41,Olympic National Park
+2018-05-01,56,Olympic National Park
+2018-06-01,63,Olympic National Park
+2018-07-01,70,Olympic National Park
+2018-08-01,66,Olympic National Park
+2018-09-01,45,Olympic National Park
+2018-10-01,29,Olympic National Park
+2018-11-01,24,Olympic National Park
+2018-12-01,25,Olympic National Park
+2019-01-01,32,Olympic National Park
+2019-02-01,30,Olympic National Park
+2019-03-01,40,Olympic National Park
+2019-04-01,42,Olympic National Park
+2019-05-01,54,Olympic National Park
+2019-06-01,64,Olympic National Park
+2019-07-01,61,Olympic National Park
+2019-08-01,59,Olympic National Park
+2019-09-01,42,Olympic National Park
+2019-10-01,30,Olympic National Park
+2019-11-01,25,Olympic National Park
+2019-12-01,25,Olympic National Park
+2020-01-01,33,Olympic National Park
+2020-02-01,39,Olympic National Park
+2020-03-01,25,Olympic National Park
+2020-04-01,24,Olympic National Park
+2020-05-01,40,Olympic National Park
+2020-06-01,47,Olympic National Park
+2020-07-01,66,Olympic National Park
+2020-08-01,60,Olympic National Park
+2020-09-01,46,Olympic National Park
+2020-10-01,30,Olympic National Park
+2020-11-01,20,Olympic National Park
+2020-12-01,20,Olympic National Park
+2021-01-01,28,Olympic National Park
+2021-02-01,27,Olympic National Park
+2021-03-01,37,Olympic National Park
+2021-04-01,52,Olympic National Park
+2021-05-01,58,Olympic National Park
+2021-06-01,71,Olympic National Park
+2021-07-01,77,Olympic National Park
+2021-08-01,64,Olympic National Park
+2021-09-01,46,Olympic National Park
+2021-10-01,30,Olympic National Park
+2021-11-01,24,Olympic National Park
+2021-12-01,21,Olympic National Park
+2022-01-01,38,Olympic National Park
+2022-02-01,44,Olympic National Park
+2022-03-01,47,Olympic National Park
+2022-04-01,51,Olympic National Park
+2022-05-01,63,Olympic National Park
+2022-06-01,71,Olympic National Park
+2022-07-01,84,Olympic National Park
+2022-08-01,68,Olympic National Park
+2022-09-01,49,Olympic National Park
+2022-10-01,36,Olympic National Park
+2022-11-01,28,Olympic National Park
+2022-12-01,29,Olympic National Park
+2023-01-01,42,Olympic National Park
+2023-02-01,40,Olympic National Park
+2023-03-01,42,Olympic National Park
+2023-04-01,54,Olympic National Park
+2023-05-01,74,Olympic National Park
+2023-06-01,92,Olympic National Park
+2023-07-01,94,Olympic National Park
+2023-08-01,77,Olympic National Park
+2023-09-01,58,Olympic National Park
+2023-10-01,37,Olympic National Park
+2023-11-01,29,Olympic National Park
+2023-12-01,38,Olympic National Park
+2024-01-01,44,Olympic National Park
+2024-02-01,53,Olympic National Park
+2024-03-01,54,Olympic National Park
+2024-04-01,61,Olympic National Park
+2024-05-01,78,Olympic National Park
+2024-06-01,90,Olympic National Park
+2024-07-01,96,Olympic National Park
+2024-08-01,88,Olympic National Park
+2024-09-01,57,Olympic National Park
+2024-10-01,37,Olympic National Park
+2024-11-01,31,Olympic National Park
+2024-12-01,34,Olympic National Park
+2004-01-01,19,Grand Teton National Park
+2004-02-01,22,Grand Teton National Park
+2004-03-01,24,Grand Teton National Park
+2004-04-01,25,Grand Teton National Park
+2004-05-01,34,Grand Teton National Park
+2004-06-01,35,Grand Teton National Park
+2004-07-01,42,Grand Teton National Park
+2004-08-01,26,Grand Teton National Park
+2004-09-01,16,Grand Teton National Park
+2004-10-01,13,Grand Teton National Park
+2004-11-01,10,Grand Teton National Park
+2004-12-01,15,Grand Teton National Park
+2005-01-01,15,Grand Teton National Park
+2005-02-01,20,Grand Teton National Park
+2005-03-01,21,Grand Teton National Park
+2005-04-01,24,Grand Teton National Park
+2005-05-01,32,Grand Teton National Park
+2005-06-01,36,Grand Teton National Park
+2005-07-01,27,Grand Teton National Park
+2005-08-01,27,Grand Teton National Park
+2005-09-01,17,Grand Teton National Park
+2005-10-01,10,Grand Teton National Park
+2005-11-01,9,Grand Teton National Park
+2005-12-01,9,Grand Teton National Park
+2006-01-01,19,Grand Teton National Park
+2006-02-01,17,Grand Teton National Park
+2006-03-01,18,Grand Teton National Park
+2006-04-01,23,Grand Teton National Park
+2006-05-01,24,Grand Teton National Park
+2006-06-01,28,Grand Teton National Park
+2006-07-01,30,Grand Teton National Park
+2006-08-01,25,Grand Teton National Park
+2006-09-01,17,Grand Teton National Park
+2006-10-01,14,Grand Teton National Park
+2006-11-01,9,Grand Teton National Park
+2006-12-01,12,Grand Teton National Park
+2007-01-01,18,Grand Teton National Park
+2007-02-01,18,Grand Teton National Park
+2007-03-01,18,Grand Teton National Park
+2007-04-01,23,Grand Teton National Park
+2007-05-01,30,Grand Teton National Park
+2007-06-01,31,Grand Teton National Park
+2007-07-01,35,Grand Teton National Park
+2007-08-01,26,Grand Teton National Park
+2007-09-01,16,Grand Teton National Park
+2007-10-01,12,Grand Teton National Park
+2007-11-01,12,Grand Teton National Park
+2007-12-01,10,Grand Teton National Park
+2008-01-01,16,Grand Teton National Park
+2008-02-01,16,Grand Teton National Park
+2008-03-01,17,Grand Teton National Park
+2008-04-01,16,Grand Teton National Park
+2008-05-01,22,Grand Teton National Park
+2008-06-01,27,Grand Teton National Park
+2008-07-01,27,Grand Teton National Park
+2008-08-01,23,Grand Teton National Park
+2008-09-01,17,Grand Teton National Park
+2008-10-01,10,Grand Teton National Park
+2008-11-01,10,Grand Teton National Park
+2008-12-01,9,Grand Teton National Park
+2009-01-01,17,Grand Teton National Park
+2009-02-01,15,Grand Teton National Park
+2009-03-01,17,Grand Teton National Park
+2009-04-01,19,Grand Teton National Park
+2009-05-01,26,Grand Teton National Park
+2009-06-01,35,Grand Teton National Park
+2009-07-01,35,Grand Teton National Park
+2009-08-01,28,Grand Teton National Park
+2009-09-01,24,Grand Teton National Park
+2009-10-01,18,Grand Teton National Park
+2009-11-01,12,Grand Teton National Park
+2009-12-01,11,Grand Teton National Park
+2010-01-01,19,Grand Teton National Park
+2010-02-01,15,Grand Teton National Park
+2010-03-01,20,Grand Teton National Park
+2010-04-01,19,Grand Teton National Park
+2010-05-01,28,Grand Teton National Park
+2010-06-01,30,Grand Teton National Park
+2010-07-01,35,Grand Teton National Park
+2010-08-01,26,Grand Teton National Park
+2010-09-01,16,Grand Teton National Park
+2010-10-01,10,Grand Teton National Park
+2010-11-01,10,Grand Teton National Park
+2010-12-01,9,Grand Teton National Park
+2011-01-01,17,Grand Teton National Park
+2011-02-01,14,Grand Teton National Park
+2011-03-01,13,Grand Teton National Park
+2011-04-01,16,Grand Teton National Park
+2011-05-01,21,Grand Teton National Park
+2011-06-01,31,Grand Teton National Park
+2011-07-01,35,Grand Teton National Park
+2011-08-01,27,Grand Teton National Park
+2011-09-01,18,Grand Teton National Park
+2011-10-01,11,Grand Teton National Park
+2011-11-01,10,Grand Teton National Park
+2011-12-01,10,Grand Teton National Park
+2012-01-01,13,Grand Teton National Park
+2012-02-01,14,Grand Teton National Park
+2012-03-01,14,Grand Teton National Park
+2012-04-01,17,Grand Teton National Park
+2012-05-01,26,Grand Teton National Park
+2012-06-01,32,Grand Teton National Park
+2012-07-01,32,Grand Teton National Park
+2012-08-01,27,Grand Teton National Park
+2012-09-01,18,Grand Teton National Park
+2012-10-01,12,Grand Teton National Park
+2012-11-01,9,Grand Teton National Park
+2012-12-01,11,Grand Teton National Park
+2013-01-01,16,Grand Teton National Park
+2013-02-01,14,Grand Teton National Park
+2013-03-01,15,Grand Teton National Park
+2013-04-01,18,Grand Teton National Park
+2013-05-01,26,Grand Teton National Park
+2013-06-01,36,Grand Teton National Park
+2013-07-01,36,Grand Teton National Park
+2013-08-01,30,Grand Teton National Park
+2013-09-01,21,Grand Teton National Park
+2013-10-01,12,Grand Teton National Park
+2013-11-01,10,Grand Teton National Park
+2013-12-01,10,Grand Teton National Park
+2014-01-01,16,Grand Teton National Park
+2014-02-01,16,Grand Teton National Park
+2014-03-01,16,Grand Teton National Park
+2014-04-01,18,Grand Teton National Park
+2014-05-01,26,Grand Teton National Park
+2014-06-01,36,Grand Teton National Park
+2014-07-01,39,Grand Teton National Park
+2014-08-01,29,Grand Teton National Park
+2014-09-01,21,Grand Teton National Park
+2014-10-01,13,Grand Teton National Park
+2014-11-01,11,Grand Teton National Park
+2014-12-01,13,Grand Teton National Park
+2015-01-01,19,Grand Teton National Park
+2015-02-01,17,Grand Teton National Park
+2015-03-01,21,Grand Teton National Park
+2015-04-01,23,Grand Teton National Park
+2015-05-01,26,Grand Teton National Park
+2015-06-01,28,Grand Teton National Park
+2015-07-01,32,Grand Teton National Park
+2015-08-01,28,Grand Teton National Park
+2015-09-01,21,Grand Teton National Park
+2015-10-01,14,Grand Teton National Park
+2015-11-01,11,Grand Teton National Park
+2015-12-01,11,Grand Teton National Park
+2016-01-01,14,Grand Teton National Park
+2016-02-01,15,Grand Teton National Park
+2016-03-01,16,Grand Teton National Park
+2016-04-01,19,Grand Teton National Park
+2016-05-01,26,Grand Teton National Park
+2016-06-01,32,Grand Teton National Park
+2016-07-01,32,Grand Teton National Park
+2016-08-01,29,Grand Teton National Park
+2016-09-01,19,Grand Teton National Park
+2016-10-01,13,Grand Teton National Park
+2016-11-01,11,Grand Teton National Park
+2016-12-01,12,Grand Teton National Park
+2017-01-01,17,Grand Teton National Park
+2017-02-01,16,Grand Teton National Park
+2017-03-01,15,Grand Teton National Park
+2017-04-01,18,Grand Teton National Park
+2017-05-01,25,Grand Teton National Park
+2017-06-01,33,Grand Teton National Park
+2017-07-01,33,Grand Teton National Park
+2017-08-01,34,Grand Teton National Park
+2017-09-01,22,Grand Teton National Park
+2017-10-01,14,Grand Teton National Park
+2017-11-01,12,Grand Teton National Park
+2017-12-01,12,Grand Teton National Park
+2018-01-01,18,Grand Teton National Park
+2018-02-01,17,Grand Teton National Park
+2018-03-01,16,Grand Teton National Park
+2018-04-01,19,Grand Teton National Park
+2018-05-01,30,Grand Teton National Park
+2018-06-01,37,Grand Teton National Park
+2018-07-01,39,Grand Teton National Park
+2018-08-01,32,Grand Teton National Park
+2018-09-01,21,Grand Teton National Park
+2018-10-01,13,Grand Teton National Park
+2018-11-01,9,Grand Teton National Park
+2018-12-01,12,Grand Teton National Park
+2019-01-01,16,Grand Teton National Park
+2019-02-01,15,Grand Teton National Park
+2019-03-01,16,Grand Teton National Park
+2019-04-01,18,Grand Teton National Park
+2019-05-01,28,Grand Teton National Park
+2019-06-01,34,Grand Teton National Park
+2019-07-01,37,Grand Teton National Park
+2019-08-01,30,Grand Teton National Park
+2019-09-01,26,Grand Teton National Park
+2019-10-01,14,Grand Teton National Park
+2019-11-01,10,Grand Teton National Park
+2019-12-01,12,Grand Teton National Park
+2020-01-01,19,Grand Teton National Park
+2020-02-01,18,Grand Teton National Park
+2020-03-01,13,Grand Teton National Park
+2020-04-01,12,Grand Teton National Park
+2020-05-01,29,Grand Teton National Park
+2020-06-01,47,Grand Teton National Park
+2020-07-01,57,Grand Teton National Park
+2020-08-01,45,Grand Teton National Park
+2020-09-01,37,Grand Teton National Park
+2020-10-01,26,Grand Teton National Park
+2020-11-01,13,Grand Teton National Park
+2020-12-01,16,Grand Teton National Park
+2021-01-01,23,Grand Teton National Park
+2021-02-01,23,Grand Teton National Park
+2021-03-01,26,Grand Teton National Park
+2021-04-01,31,Grand Teton National Park
+2021-05-01,38,Grand Teton National Park
+2021-06-01,52,Grand Teton National Park
+2021-07-01,48,Grand Teton National Park
+2021-08-01,40,Grand Teton National Park
+2021-09-01,100,Grand Teton National Park
+2021-10-01,25,Grand Teton National Park
+2021-11-01,14,Grand Teton National Park
+2021-12-01,16,Grand Teton National Park
+2022-01-01,29,Grand Teton National Park
+2022-02-01,29,Grand Teton National Park
+2022-03-01,28,Grand Teton National Park
+2022-04-01,30,Grand Teton National Park
+2022-05-01,36,Grand Teton National Park
+2022-06-01,50,Grand Teton National Park
+2022-07-01,43,Grand Teton National Park
+2022-08-01,37,Grand Teton National Park
+2022-09-01,30,Grand Teton National Park
+2022-10-01,20,Grand Teton National Park
+2022-11-01,13,Grand Teton National Park
+2022-12-01,15,Grand Teton National Park
+2023-01-01,22,Grand Teton National Park
+2023-02-01,21,Grand Teton National Park
+2023-03-01,21,Grand Teton National Park
+2023-04-01,24,Grand Teton National Park
+2023-05-01,34,Grand Teton National Park
+2023-06-01,44,Grand Teton National Park
+2023-07-01,43,Grand Teton National Park
+2023-08-01,41,Grand Teton National Park
+2023-09-01,28,Grand Teton National Park
+2023-10-01,18,Grand Teton National Park
+2023-11-01,12,Grand Teton National Park
+2023-12-01,14,Grand Teton National Park
+2024-01-01,22,Grand Teton National Park
+2024-02-01,24,Grand Teton National Park
+2024-03-01,23,Grand Teton National Park
+2024-04-01,25,Grand Teton National Park
+2024-05-01,39,Grand Teton National Park
+2024-06-01,42,Grand Teton National Park
+2024-07-01,39,Grand Teton National Park
+2024-08-01,35,Grand Teton National Park
+2024-09-01,28,Grand Teton National Park
+2024-10-01,18,Grand Teton National Park
+2024-11-01,15,Grand Teton National Park
+2024-12-01,17,Grand Teton National Park
+2004-01-01,0,Cuyahoga Valley National Park
+2004-02-01,42,Cuyahoga Valley National Park
+2004-03-01,0,Cuyahoga Valley National Park
+2004-04-01,35,Cuyahoga Valley National Park
+2004-05-01,42,Cuyahoga Valley National Park
+2004-06-01,28,Cuyahoga Valley National Park
+2004-07-01,66,Cuyahoga Valley National Park
+2004-08-01,32,Cuyahoga Valley National Park
+2004-09-01,0,Cuyahoga Valley National Park
+2004-10-01,42,Cuyahoga Valley National Park
+2004-11-01,0,Cuyahoga Valley National Park
+2004-12-01,0,Cuyahoga Valley National Park
+2005-01-01,29,Cuyahoga Valley National Park
+2005-02-01,0,Cuyahoga Valley National Park
+2005-03-01,19,Cuyahoga Valley National Park
+2005-04-01,27,Cuyahoga Valley National Park
+2005-05-01,37,Cuyahoga Valley National Park
+2005-06-01,40,Cuyahoga Valley National Park
+2005-07-01,39,Cuyahoga Valley National Park
+2005-08-01,35,Cuyahoga Valley National Park
+2005-09-01,24,Cuyahoga Valley National Park
+2005-10-01,24,Cuyahoga Valley National Park
+2005-11-01,22,Cuyahoga Valley National Park
+2005-12-01,0,Cuyahoga Valley National Park
+2006-01-01,21,Cuyahoga Valley National Park
+2006-02-01,20,Cuyahoga Valley National Park
+2006-03-01,47,Cuyahoga Valley National Park
+2006-04-01,34,Cuyahoga Valley National Park
+2006-05-01,29,Cuyahoga Valley National Park
+2006-06-01,46,Cuyahoga Valley National Park
+2006-07-01,40,Cuyahoga Valley National Park
+2006-08-01,25,Cuyahoga Valley National Park
+2006-09-01,30,Cuyahoga Valley National Park
+2006-10-01,25,Cuyahoga Valley National Park
+2006-11-01,18,Cuyahoga Valley National Park
+2006-12-01,14,Cuyahoga Valley National Park
+2007-01-01,24,Cuyahoga Valley National Park
+2007-02-01,19,Cuyahoga Valley National Park
+2007-03-01,20,Cuyahoga Valley National Park
+2007-04-01,24,Cuyahoga Valley National Park
+2007-05-01,36,Cuyahoga Valley National Park
+2007-06-01,95,Cuyahoga Valley National Park
+2007-07-01,46,Cuyahoga Valley National Park
+2007-08-01,33,Cuyahoga Valley National Park
+2007-09-01,36,Cuyahoga Valley National Park
+2007-10-01,34,Cuyahoga Valley National Park
+2007-11-01,16,Cuyahoga Valley National Park
+2007-12-01,15,Cuyahoga Valley National Park
+2008-01-01,17,Cuyahoga Valley National Park
+2008-02-01,21,Cuyahoga Valley National Park
+2008-03-01,16,Cuyahoga Valley National Park
+2008-04-01,31,Cuyahoga Valley National Park
+2008-05-01,39,Cuyahoga Valley National Park
+2008-06-01,31,Cuyahoga Valley National Park
+2008-07-01,30,Cuyahoga Valley National Park
+2008-08-01,33,Cuyahoga Valley National Park
+2008-09-01,31,Cuyahoga Valley National Park
+2008-10-01,31,Cuyahoga Valley National Park
+2008-11-01,15,Cuyahoga Valley National Park
+2008-12-01,10,Cuyahoga Valley National Park
+2009-01-01,23,Cuyahoga Valley National Park
+2009-02-01,21,Cuyahoga Valley National Park
+2009-03-01,31,Cuyahoga Valley National Park
+2009-04-01,30,Cuyahoga Valley National Park
+2009-05-01,44,Cuyahoga Valley National Park
+2009-06-01,38,Cuyahoga Valley National Park
+2009-07-01,47,Cuyahoga Valley National Park
+2009-08-01,57,Cuyahoga Valley National Park
+2009-09-01,48,Cuyahoga Valley National Park
+2009-10-01,44,Cuyahoga Valley National Park
+2009-11-01,31,Cuyahoga Valley National Park
+2009-12-01,18,Cuyahoga Valley National Park
+2010-01-01,23,Cuyahoga Valley National Park
+2010-02-01,20,Cuyahoga Valley National Park
+2010-03-01,28,Cuyahoga Valley National Park
+2010-04-01,35,Cuyahoga Valley National Park
+2010-05-01,41,Cuyahoga Valley National Park
+2010-06-01,41,Cuyahoga Valley National Park
+2010-07-01,46,Cuyahoga Valley National Park
+2010-08-01,42,Cuyahoga Valley National Park
+2010-09-01,37,Cuyahoga Valley National Park
+2010-10-01,38,Cuyahoga Valley National Park
+2010-11-01,16,Cuyahoga Valley National Park
+2010-12-01,15,Cuyahoga Valley National Park
+2011-01-01,19,Cuyahoga Valley National Park
+2011-02-01,15,Cuyahoga Valley National Park
+2011-03-01,22,Cuyahoga Valley National Park
+2011-04-01,35,Cuyahoga Valley National Park
+2011-05-01,43,Cuyahoga Valley National Park
+2011-06-01,51,Cuyahoga Valley National Park
+2011-07-01,51,Cuyahoga Valley National Park
+2011-08-01,39,Cuyahoga Valley National Park
+2011-09-01,41,Cuyahoga Valley National Park
+2011-10-01,36,Cuyahoga Valley National Park
+2011-11-01,30,Cuyahoga Valley National Park
+2011-12-01,17,Cuyahoga Valley National Park
+2012-01-01,22,Cuyahoga Valley National Park
+2012-02-01,20,Cuyahoga Valley National Park
+2012-03-01,28,Cuyahoga Valley National Park
+2012-04-01,33,Cuyahoga Valley National Park
+2012-05-01,46,Cuyahoga Valley National Park
+2012-06-01,48,Cuyahoga Valley National Park
+2012-07-01,43,Cuyahoga Valley National Park
+2012-08-01,50,Cuyahoga Valley National Park
+2012-09-01,41,Cuyahoga Valley National Park
+2012-10-01,27,Cuyahoga Valley National Park
+2012-11-01,17,Cuyahoga Valley National Park
+2012-12-01,16,Cuyahoga Valley National Park
+2013-01-01,17,Cuyahoga Valley National Park
+2013-02-01,19,Cuyahoga Valley National Park
+2013-03-01,26,Cuyahoga Valley National Park
+2013-04-01,30,Cuyahoga Valley National Park
+2013-05-01,42,Cuyahoga Valley National Park
+2013-06-01,46,Cuyahoga Valley National Park
+2013-07-01,45,Cuyahoga Valley National Park
+2013-08-01,42,Cuyahoga Valley National Park
+2013-09-01,43,Cuyahoga Valley National Park
+2013-10-01,43,Cuyahoga Valley National Park
+2013-11-01,20,Cuyahoga Valley National Park
+2013-12-01,17,Cuyahoga Valley National Park
+2014-01-01,19,Cuyahoga Valley National Park
+2014-02-01,17,Cuyahoga Valley National Park
+2014-03-01,24,Cuyahoga Valley National Park
+2014-04-01,31,Cuyahoga Valley National Park
+2014-05-01,44,Cuyahoga Valley National Park
+2014-06-01,42,Cuyahoga Valley National Park
+2014-07-01,48,Cuyahoga Valley National Park
+2014-08-01,51,Cuyahoga Valley National Park
+2014-09-01,37,Cuyahoga Valley National Park
+2014-10-01,36,Cuyahoga Valley National Park
+2014-11-01,18,Cuyahoga Valley National Park
+2014-12-01,16,Cuyahoga Valley National Park
+2015-01-01,18,Cuyahoga Valley National Park
+2015-02-01,17,Cuyahoga Valley National Park
+2015-03-01,27,Cuyahoga Valley National Park
+2015-04-01,38,Cuyahoga Valley National Park
+2015-05-01,45,Cuyahoga Valley National Park
+2015-06-01,48,Cuyahoga Valley National Park
+2015-07-01,60,Cuyahoga Valley National Park
+2015-08-01,52,Cuyahoga Valley National Park
+2015-09-01,41,Cuyahoga Valley National Park
+2015-10-01,39,Cuyahoga Valley National Park
+2015-11-01,20,Cuyahoga Valley National Park
+2015-12-01,20,Cuyahoga Valley National Park
+2016-01-01,20,Cuyahoga Valley National Park
+2016-02-01,25,Cuyahoga Valley National Park
+2016-03-01,33,Cuyahoga Valley National Park
+2016-04-01,42,Cuyahoga Valley National Park
+2016-05-01,58,Cuyahoga Valley National Park
+2016-06-01,67,Cuyahoga Valley National Park
+2016-07-01,71,Cuyahoga Valley National Park
+2016-08-01,57,Cuyahoga Valley National Park
+2016-09-01,46,Cuyahoga Valley National Park
+2016-10-01,45,Cuyahoga Valley National Park
+2016-11-01,28,Cuyahoga Valley National Park
+2016-12-01,19,Cuyahoga Valley National Park
+2017-01-01,27,Cuyahoga Valley National Park
+2017-02-01,34,Cuyahoga Valley National Park
+2017-03-01,31,Cuyahoga Valley National Park
+2017-04-01,50,Cuyahoga Valley National Park
+2017-05-01,54,Cuyahoga Valley National Park
+2017-06-01,70,Cuyahoga Valley National Park
+2017-07-01,69,Cuyahoga Valley National Park
+2017-08-01,58,Cuyahoga Valley National Park
+2017-09-01,44,Cuyahoga Valley National Park
+2017-10-01,44,Cuyahoga Valley National Park
+2017-11-01,27,Cuyahoga Valley National Park
+2017-12-01,21,Cuyahoga Valley National Park
+2018-01-01,26,Cuyahoga Valley National Park
+2018-02-01,28,Cuyahoga Valley National Park
+2018-03-01,35,Cuyahoga Valley National Park
+2018-04-01,41,Cuyahoga Valley National Park
+2018-05-01,64,Cuyahoga Valley National Park
+2018-06-01,66,Cuyahoga Valley National Park
+2018-07-01,79,Cuyahoga Valley National Park
+2018-08-01,60,Cuyahoga Valley National Park
+2018-09-01,48,Cuyahoga Valley National Park
+2018-10-01,49,Cuyahoga Valley National Park
+2018-11-01,29,Cuyahoga Valley National Park
+2018-12-01,28,Cuyahoga Valley National Park
+2019-01-01,28,Cuyahoga Valley National Park
+2019-02-01,31,Cuyahoga Valley National Park
+2019-03-01,41,Cuyahoga Valley National Park
+2019-04-01,51,Cuyahoga Valley National Park
+2019-05-01,67,Cuyahoga Valley National Park
+2019-06-01,80,Cuyahoga Valley National Park
+2019-07-01,78,Cuyahoga Valley National Park
+2019-08-01,76,Cuyahoga Valley National Park
+2019-09-01,62,Cuyahoga Valley National Park
+2019-10-01,64,Cuyahoga Valley National Park
+2019-11-01,31,Cuyahoga Valley National Park
+2019-12-01,30,Cuyahoga Valley National Park
+2020-01-01,32,Cuyahoga Valley National Park
+2020-02-01,34,Cuyahoga Valley National Park
+2020-03-01,38,Cuyahoga Valley National Park
+2020-04-01,37,Cuyahoga Valley National Park
+2020-05-01,66,Cuyahoga Valley National Park
+2020-06-01,86,Cuyahoga Valley National Park
+2020-07-01,82,Cuyahoga Valley National Park
+2020-08-01,80,Cuyahoga Valley National Park
+2020-09-01,69,Cuyahoga Valley National Park
+2020-10-01,74,Cuyahoga Valley National Park
+2020-11-01,38,Cuyahoga Valley National Park
+2020-12-01,26,Cuyahoga Valley National Park
+2021-01-01,34,Cuyahoga Valley National Park
+2021-02-01,35,Cuyahoga Valley National Park
+2021-03-01,54,Cuyahoga Valley National Park
+2021-04-01,60,Cuyahoga Valley National Park
+2021-05-01,74,Cuyahoga Valley National Park
+2021-06-01,90,Cuyahoga Valley National Park
+2021-07-01,89,Cuyahoga Valley National Park
+2021-08-01,71,Cuyahoga Valley National Park
+2021-09-01,73,Cuyahoga Valley National Park
+2021-10-01,63,Cuyahoga Valley National Park
+2021-11-01,37,Cuyahoga Valley National Park
+2021-12-01,28,Cuyahoga Valley National Park
+2022-01-01,41,Cuyahoga Valley National Park
+2022-02-01,40,Cuyahoga Valley National Park
+2022-03-01,55,Cuyahoga Valley National Park
+2022-04-01,73,Cuyahoga Valley National Park
+2022-05-01,75,Cuyahoga Valley National Park
+2022-06-01,82,Cuyahoga Valley National Park
+2022-07-01,91,Cuyahoga Valley National Park
+2022-08-01,81,Cuyahoga Valley National Park
+2022-09-01,55,Cuyahoga Valley National Park
+2022-10-01,67,Cuyahoga Valley National Park
+2022-11-01,35,Cuyahoga Valley National Park
+2022-12-01,31,Cuyahoga Valley National Park
+2023-01-01,47,Cuyahoga Valley National Park
+2023-02-01,47,Cuyahoga Valley National Park
+2023-03-01,60,Cuyahoga Valley National Park
+2023-04-01,74,Cuyahoga Valley National Park
+2023-05-01,83,Cuyahoga Valley National Park
+2023-06-01,86,Cuyahoga Valley National Park
+2023-07-01,92,Cuyahoga Valley National Park
+2023-08-01,78,Cuyahoga Valley National Park
+2023-09-01,80,Cuyahoga Valley National Park
+2023-10-01,70,Cuyahoga Valley National Park
+2023-11-01,43,Cuyahoga Valley National Park
+2023-12-01,39,Cuyahoga Valley National Park
+2024-01-01,48,Cuyahoga Valley National Park
+2024-02-01,53,Cuyahoga Valley National Park
+2024-03-01,69,Cuyahoga Valley National Park
+2024-04-01,82,Cuyahoga Valley National Park
+2024-05-01,87,Cuyahoga Valley National Park
+2024-06-01,96,Cuyahoga Valley National Park
+2024-07-01,100,Cuyahoga Valley National Park
+2024-08-01,82,Cuyahoga Valley National Park
+2024-09-01,84,Cuyahoga Valley National Park
+2024-10-01,81,Cuyahoga Valley National Park
+2024-11-01,55,Cuyahoga Valley National Park
+2024-12-01,42,Cuyahoga Valley National Park
+2004-01-01,42,Joshua Tree National Park
+2004-02-01,61,Joshua Tree National Park
+2004-03-01,74,Joshua Tree National Park
+2004-04-01,58,Joshua Tree National Park
+2004-05-01,36,Joshua Tree National Park
+2004-06-01,24,Joshua Tree National Park
+2004-07-01,33,Joshua Tree National Park
+2004-08-01,23,Joshua Tree National Park
+2004-09-01,29,Joshua Tree National Park
+2004-10-01,43,Joshua Tree National Park
+2004-11-01,48,Joshua Tree National Park
+2004-12-01,40,Joshua Tree National Park
+2005-01-01,39,Joshua Tree National Park
+2005-02-01,52,Joshua Tree National Park
+2005-03-01,100,Joshua Tree National Park
+2005-04-01,69,Joshua Tree National Park
+2005-05-01,48,Joshua Tree National Park
+2005-06-01,30,Joshua Tree National Park
+2005-07-01,23,Joshua Tree National Park
+2005-08-01,37,Joshua Tree National Park
+2005-09-01,31,Joshua Tree National Park
+2005-10-01,35,Joshua Tree National Park
+2005-11-01,49,Joshua Tree National Park
+2005-12-01,39,Joshua Tree National Park
+2006-01-01,48,Joshua Tree National Park
+2006-02-01,43,Joshua Tree National Park
+2006-03-01,57,Joshua Tree National Park
+2006-04-01,46,Joshua Tree National Park
+2006-05-01,36,Joshua Tree National Park
+2006-06-01,29,Joshua Tree National Park
+2006-07-01,20,Joshua Tree National Park
+2006-08-01,24,Joshua Tree National Park
+2006-09-01,32,Joshua Tree National Park
+2006-10-01,41,Joshua Tree National Park
+2006-11-01,41,Joshua Tree National Park
+2006-12-01,41,Joshua Tree National Park
+2007-01-01,39,Joshua Tree National Park
+2007-02-01,46,Joshua Tree National Park
+2007-03-01,50,Joshua Tree National Park
+2007-04-01,47,Joshua Tree National Park
+2007-05-01,32,Joshua Tree National Park
+2007-06-01,23,Joshua Tree National Park
+2007-07-01,20,Joshua Tree National Park
+2007-08-01,25,Joshua Tree National Park
+2007-09-01,26,Joshua Tree National Park
+2007-10-01,32,Joshua Tree National Park
+2007-11-01,35,Joshua Tree National Park
+2007-12-01,39,Joshua Tree National Park
+2008-01-01,35,Joshua Tree National Park
+2008-02-01,40,Joshua Tree National Park
+2008-03-01,59,Joshua Tree National Park
+2008-04-01,42,Joshua Tree National Park
+2008-05-01,29,Joshua Tree National Park
+2008-06-01,20,Joshua Tree National Park
+2008-07-01,18,Joshua Tree National Park
+2008-08-01,17,Joshua Tree National Park
+2008-09-01,24,Joshua Tree National Park
+2008-10-01,31,Joshua Tree National Park
+2008-11-01,36,Joshua Tree National Park
+2008-12-01,34,Joshua Tree National Park
+2009-01-01,39,Joshua Tree National Park
+2009-02-01,43,Joshua Tree National Park
+2009-03-01,46,Joshua Tree National Park
+2009-04-01,41,Joshua Tree National Park
+2009-05-01,30,Joshua Tree National Park
+2009-06-01,27,Joshua Tree National Park
+2009-07-01,23,Joshua Tree National Park
+2009-08-01,28,Joshua Tree National Park
+2009-09-01,29,Joshua Tree National Park
+2009-10-01,34,Joshua Tree National Park
+2009-11-01,43,Joshua Tree National Park
+2009-12-01,46,Joshua Tree National Park
+2010-01-01,55,Joshua Tree National Park
+2010-02-01,58,Joshua Tree National Park
+2010-03-01,72,Joshua Tree National Park
+2010-04-01,59,Joshua Tree National Park
+2010-05-01,46,Joshua Tree National Park
+2010-06-01,36,Joshua Tree National Park
+2010-07-01,30,Joshua Tree National Park
+2010-08-01,35,Joshua Tree National Park
+2010-09-01,36,Joshua Tree National Park
+2010-10-01,40,Joshua Tree National Park
+2010-11-01,42,Joshua Tree National Park
+2010-12-01,41,Joshua Tree National Park
+2011-01-01,48,Joshua Tree National Park
+2011-02-01,43,Joshua Tree National Park
+2011-03-01,41,Joshua Tree National Park
+2011-04-01,41,Joshua Tree National Park
+2011-05-01,33,Joshua Tree National Park
+2011-06-01,26,Joshua Tree National Park
+2011-07-01,23,Joshua Tree National Park
+2011-08-01,27,Joshua Tree National Park
+2011-09-01,23,Joshua Tree National Park
+2011-10-01,30,Joshua Tree National Park
+2011-11-01,29,Joshua Tree National Park
+2011-12-01,31,Joshua Tree National Park
+2012-01-01,33,Joshua Tree National Park
+2012-02-01,38,Joshua Tree National Park
+2012-03-01,43,Joshua Tree National Park
+2012-04-01,39,Joshua Tree National Park
+2012-05-01,27,Joshua Tree National Park
+2012-06-01,20,Joshua Tree National Park
+2012-07-01,21,Joshua Tree National Park
+2012-08-01,21,Joshua Tree National Park
+2012-09-01,21,Joshua Tree National Park
+2012-10-01,26,Joshua Tree National Park
+2012-11-01,30,Joshua Tree National Park
+2012-12-01,32,Joshua Tree National Park
+2013-01-01,44,Joshua Tree National Park
+2013-02-01,40,Joshua Tree National Park
+2013-03-01,45,Joshua Tree National Park
+2013-04-01,40,Joshua Tree National Park
+2013-05-01,27,Joshua Tree National Park
+2013-06-01,24,Joshua Tree National Park
+2013-07-01,20,Joshua Tree National Park
+2013-08-01,24,Joshua Tree National Park
+2013-09-01,21,Joshua Tree National Park
+2013-10-01,35,Joshua Tree National Park
+2013-11-01,43,Joshua Tree National Park
+2013-12-01,37,Joshua Tree National Park
+2014-01-01,38,Joshua Tree National Park
+2014-02-01,40,Joshua Tree National Park
+2014-03-01,43,Joshua Tree National Park
+2014-04-01,38,Joshua Tree National Park
+2014-05-01,30,Joshua Tree National Park
+2014-06-01,25,Joshua Tree National Park
+2014-07-01,36,Joshua Tree National Park
+2014-08-01,36,Joshua Tree National Park
+2014-09-01,32,Joshua Tree National Park
+2014-10-01,39,Joshua Tree National Park
+2014-11-01,44,Joshua Tree National Park
+2014-12-01,55,Joshua Tree National Park
+2015-01-01,51,Joshua Tree National Park
+2015-02-01,52,Joshua Tree National Park
+2015-03-01,51,Joshua Tree National Park
+2015-04-01,39,Joshua Tree National Park
+2015-05-01,33,Joshua Tree National Park
+2015-06-01,28,Joshua Tree National Park
+2015-07-01,28,Joshua Tree National Park
+2015-08-01,33,Joshua Tree National Park
+2015-09-01,32,Joshua Tree National Park
+2015-10-01,34,Joshua Tree National Park
+2015-11-01,40,Joshua Tree National Park
+2015-12-01,45,Joshua Tree National Park
+2016-01-01,44,Joshua Tree National Park
+2016-02-01,43,Joshua Tree National Park
+2016-03-01,60,Joshua Tree National Park
+2016-04-01,51,Joshua Tree National Park
+2016-05-01,47,Joshua Tree National Park
+2016-06-01,35,Joshua Tree National Park
+2016-07-01,38,Joshua Tree National Park
+2016-08-01,47,Joshua Tree National Park
+2016-09-01,41,Joshua Tree National Park
+2016-10-01,42,Joshua Tree National Park
+2016-11-01,50,Joshua Tree National Park
+2016-12-01,55,Joshua Tree National Park
+2017-01-01,56,Joshua Tree National Park
+2017-02-01,66,Joshua Tree National Park
+2017-03-01,67,Joshua Tree National Park
+2017-04-01,57,Joshua Tree National Park
+2017-05-01,41,Joshua Tree National Park
+2017-06-01,37,Joshua Tree National Park
+2017-07-01,35,Joshua Tree National Park
+2017-08-01,48,Joshua Tree National Park
+2017-09-01,39,Joshua Tree National Park
+2017-10-01,74,Joshua Tree National Park
+2017-11-01,53,Joshua Tree National Park
+2017-12-01,57,Joshua Tree National Park
+2018-01-01,61,Joshua Tree National Park
+2018-02-01,63,Joshua Tree National Park
+2018-03-01,66,Joshua Tree National Park
+2018-04-01,52,Joshua Tree National Park
+2018-05-01,44,Joshua Tree National Park
+2018-06-01,37,Joshua Tree National Park
+2018-07-01,36,Joshua Tree National Park
+2018-08-01,37,Joshua Tree National Park
+2018-09-01,38,Joshua Tree National Park
+2018-10-01,46,Joshua Tree National Park
+2018-11-01,49,Joshua Tree National Park
+2018-12-01,60,Joshua Tree National Park
+2019-01-01,87,Joshua Tree National Park
+2019-02-01,69,Joshua Tree National Park
+2019-03-01,72,Joshua Tree National Park
+2019-04-01,59,Joshua Tree National Park
+2019-05-01,52,Joshua Tree National Park
+2019-06-01,43,Joshua Tree National Park
+2019-07-01,41,Joshua Tree National Park
+2019-08-01,43,Joshua Tree National Park
+2019-09-01,46,Joshua Tree National Park
+2019-10-01,49,Joshua Tree National Park
+2019-11-01,54,Joshua Tree National Park
+2019-12-01,71,Joshua Tree National Park
+2020-01-01,59,Joshua Tree National Park
+2020-02-01,60,Joshua Tree National Park
+2020-03-01,55,Joshua Tree National Park
+2020-04-01,23,Joshua Tree National Park
+2020-05-01,49,Joshua Tree National Park
+2020-06-01,48,Joshua Tree National Park
+2020-07-01,47,Joshua Tree National Park
+2020-08-01,38,Joshua Tree National Park
+2020-09-01,40,Joshua Tree National Park
+2020-10-01,43,Joshua Tree National Park
+2020-11-01,52,Joshua Tree National Park
+2020-12-01,42,Joshua Tree National Park
+2021-01-01,43,Joshua Tree National Park
+2021-02-01,46,Joshua Tree National Park
+2021-03-01,56,Joshua Tree National Park
+2021-04-01,56,Joshua Tree National Park
+2021-05-01,46,Joshua Tree National Park
+2021-06-01,37,Joshua Tree National Park
+2021-07-01,35,Joshua Tree National Park
+2021-08-01,31,Joshua Tree National Park
+2021-09-01,36,Joshua Tree National Park
+2021-10-01,46,Joshua Tree National Park
+2021-11-01,50,Joshua Tree National Park
+2021-12-01,55,Joshua Tree National Park
+2022-01-01,69,Joshua Tree National Park
+2022-02-01,78,Joshua Tree National Park
+2022-03-01,72,Joshua Tree National Park
+2022-04-01,55,Joshua Tree National Park
+2022-05-01,48,Joshua Tree National Park
+2022-06-01,42,Joshua Tree National Park
+2022-07-01,44,Joshua Tree National Park
+2022-08-01,45,Joshua Tree National Park
+2022-09-01,39,Joshua Tree National Park
+2022-10-01,46,Joshua Tree National Park
+2022-11-01,53,Joshua Tree National Park
+2022-12-01,59,Joshua Tree National Park
+2023-01-01,64,Joshua Tree National Park
+2023-02-01,66,Joshua Tree National Park
+2023-03-01,72,Joshua Tree National Park
+2023-04-01,60,Joshua Tree National Park
+2023-05-01,56,Joshua Tree National Park
+2023-06-01,55,Joshua Tree National Park
+2023-07-01,51,Joshua Tree National Park
+2023-08-01,57,Joshua Tree National Park
+2023-09-01,48,Joshua Tree National Park
+2023-10-01,52,Joshua Tree National Park
+2023-11-01,56,Joshua Tree National Park
+2023-12-01,62,Joshua Tree National Park
+2024-01-01,67,Joshua Tree National Park
+2024-02-01,65,Joshua Tree National Park
+2024-03-01,69,Joshua Tree National Park
+2024-04-01,59,Joshua Tree National Park
+2024-05-01,58,Joshua Tree National Park
+2024-06-01,47,Joshua Tree National Park
+2024-07-01,38,Joshua Tree National Park
+2024-08-01,45,Joshua Tree National Park
+2024-09-01,45,Joshua Tree National Park
+2024-10-01,52,Joshua Tree National Park
+2024-11-01,58,Joshua Tree National Park
+2024-12-01,67,Joshua Tree National Park
