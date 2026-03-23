@@ -12,7 +12,7 @@ warnings.filterwarnings('ignore')
 # Load master dataset
 df = pd.read_csv('../data/master_dataset.csv')
 
-# ---- CORRELATION MATRIX ----
+# CORRELATION MATRIX
 plt.figure(figsize=(10, 6))
 corr = df[['RecreationVisitors', 'AvgGasPrice', 'AvgUnemployment',
            'AvgTemp', 'AvgPrecip', 'AvgTrendsScore']].corr()
@@ -23,7 +23,7 @@ plt.savefig('../outputs/correlation_matrix.png', dpi=150)
 plt.close()
 print("Saved correlation matrix!")
 
-# ---- ENCODE PARK NAME ----
+# ENCODE PARK NAME 
 le = LabelEncoder()
 df['ParkEncoded'] = le.fit_transform(df['ParkName'])
 
@@ -31,7 +31,7 @@ features = ['ParkEncoded', 'AvgGasPrice', 'AvgUnemployment',
             'AvgTemp', 'AvgPrecip', 'AvgTrendsScore']
 target = 'RecreationVisitors'
 
-# ---- LEAVE-ONE-YEAR-OUT CROSS VALIDATION ----
+#LEAVE-ONE-YEAR-OUT CROSS VALIDATION
 print("\n--- Leave-One-Year-Out Cross Validation ---")
 years = sorted(df['Year'].unique())
 lr_r2s, rf_r2s = [], []
@@ -69,7 +69,7 @@ print(
 print(
     f"Random Forest      — Mean R²: {np.mean(rf_r2s):.3f}, Mean MAE: {np.mean(rf_maes):,.0f} visitors")
 
-# ---- PLOT R² BY YEAR ----
+#  PLOT R² BY YEAR 
 plt.figure(figsize=(10, 5))
 plt.plot(years, lr_r2s, marker='o',
          label='Linear Regression', color='steelblue')
@@ -84,7 +84,7 @@ plt.savefig('../outputs/r2_by_year.png', dpi=150)
 plt.close()
 print("Saved R² by year plot!")
 
-# ---- FEATURE IMPORTANCE (full fit) ----
+#  FEATURE IMPORTANCE (full fit) 
 scaler_full = StandardScaler()
 X_full = scaler_full.fit_transform(df[features])
 y_full = df[target]
@@ -107,7 +107,7 @@ plt.savefig('../outputs/feature_importance.png', dpi=150)
 plt.close()
 print("Saved feature importance plot!")
 
-# ---- ACTUAL VS PREDICTED (full fit) ----
+#  ACTUAL VS PREDICTED (full fit) 
 df['Predicted'] = rf_full.predict(X_full)
 plt.figure(figsize=(8, 5))
 plt.scatter(y_full, df['Predicted'], alpha=0.6, color='steelblue')
@@ -120,7 +120,7 @@ plt.tight_layout()
 plt.savefig('../outputs/actual_vs_predicted.png', dpi=150)
 plt.close()
 print("Saved actual vs predicted plot!")
-# ---- OVERTOURISM / UNDERVISITATION FORECAST ----
+#  OVERTOURISM / UNDERVISITATION FORECAST 
 print("\n--- Forecasting 2025-2027 ---")
 
 # Project future conditions (reasonable assumptions)
@@ -175,7 +175,7 @@ forecast_df['Status'] = forecast_df['PctOfPeak'].apply(classify)
 print(forecast_df.sort_values('PctOfPeak', ascending=False))
 forecast_df.to_csv('../outputs/forecast.csv', index=False)
 
-# ---- PLOT FORECAST ----
+# PLOT FORECAST 
 fig, ax = plt.subplots(figsize=(12, 6))
 
 colors = {'Overtourism Risk': 'red', 'Stable': 'steelblue',
@@ -194,7 +194,7 @@ plt.savefig('../outputs/forecast_2027.png', dpi=150)
 plt.close()
 print("\nSaved forecast chart!")
 
-# ---- VISITATION TREND BY PARK ----
+#  VISITATION TREND BY PARK 
 fig, axes = plt.subplots(2, 5, figsize=(18, 8))
 axes = axes.flatten()
 
